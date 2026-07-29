@@ -1,0 +1,3001 @@
+selected_course,highest_qualification,qualification_marks,hours_per_week,sleep_hours_per_day,eligible
+Python,10th,81.7,8,5.1,Yes
+Machine Learning,10th,72.2,2,4.1,No
+Machine Learning,10th,70.4,23,7.2,Yes
+Java,Degree,72.1,1,7.8,Yes
+DSA,Diploma,52.5,7,8.8,No
+Python,Degree,41.1,12,7.0,Yes
+DSA,10th,96.3,13,4.4,No
+Machine Learning,Diploma,71.4,23,4.3,Yes
+Web Development,10th,88.9,4,5.9,Yes
+Web Development,12th,58.3,7,7.4,Yes
+Python,12th,68.7,8,4.8,Yes
+Machine Learning,12th,78.1,25,7.9,Yes
+Python,Diploma,60.3,3,5.1,Yes
+Web Development,12th,76.3,13,8.4,Yes
+Java,Diploma,43.8,24,6.8,Yes
+Machine Learning,Degree,91.6,13,5.8,Yes
+Java,Degree,40.7,2,8.3,No
+Java,Degree,72.6,13,5.9,Yes
+Machine Learning,Diploma,96.2,1,7.4,No
+Machine Learning,Diploma,83.4,11,4.6,No
+DSA,10th,95.1,24,5.3,Yes
+Java,10th,89.8,10,8.2,Yes
+Java,12th,58.6,6,6.7,Yes
+Machine Learning,10th,72.7,16,4.1,Yes
+Web Development,12th,38.6,19,8.7,Yes
+DSA,10th,96.6,18,7.8,Yes
+DSA,12th,51.7,20,6.1,Yes
+Machine Learning,12th,79.9,13,9.0,Yes
+DSA,Degree,42.6,8,4.3,No
+Machine Learning,12th,72.1,1,4.4,No
+Java,10th,92.0,11,4.4,No
+DSA,12th,69.0,24,8.7,Yes
+DSA,12th,84.4,14,5.0,Yes
+DSA,Diploma,61.7,15,8.3,Yes
+Python,10th,60.4,11,8.0,Yes
+Java,12th,68.8,5,6.1,Yes
+Java,10th,62.9,18,4.5,Yes
+Machine Learning,10th,96.0,25,8.2,Yes
+DSA,Degree,48.5,13,8.5,Yes
+Python,Degree,51.7,15,5.4,Yes
+Machine Learning,Degree,44.8,10,5.1,No
+Machine Learning,10th,82.1,2,4.3,No
+Machine Learning,12th,38.6,17,4.4,No
+Machine Learning,10th,77.5,8,6.0,Yes
+Machine Learning,12th,71.5,2,7.1,No
+Machine Learning,Diploma,93.9,7,7.3,No
+Web Development,Degree,43.2,21,5.5,Yes
+Python,10th,63.9,19,9.0,Yes
+Java,Diploma,43.3,12,8.4,Yes
+Web Development,Diploma,44.9,18,7.5,Yes
+Machine Learning,10th,77.1,18,5.5,Yes
+Java,Diploma,42.3,4,7.7,No
+Web Development,12th,80.2,7,7.4,Yes
+Machine Learning,Degree,50.8,2,4.5,No
+Web Development,10th,35.2,25,4.7,Yes
+Java,Degree,69.8,14,6.8,Yes
+Java,10th,87.6,19,6.8,Yes
+Python,Diploma,58.0,2,8.5,Yes
+Java,10th,57.3,18,8.4,Yes
+Machine Learning,12th,93.3,8,8.3,Yes
+Java,Degree,36.6,24,8.6,Yes
+DSA,12th,51.8,23,4.5,Yes
+DSA,12th,47.6,15,5.7,Yes
+Java,12th,36.5,7,6.0,Yes
+Python,Diploma,57.1,17,6.0,Yes
+Machine Learning,Diploma,94.2,4,8.4,No
+Machine Learning,Diploma,37.4,20,6.2,Yes
+Web Development,Degree,73.2,17,4.6,Yes
+Java,Diploma,37.8,14,4.0,Yes
+Machine Learning,12th,57.9,3,8.7,No
+Machine Learning,Diploma,76.8,4,7.6,No
+Web Development,Degree,55.5,23,5.5,Yes
+DSA,Degree,77.7,6,7.1,Yes
+Machine Learning,10th,54.1,7,6.1,No
+Web Development,Degree,62.8,22,5.1,Yes
+Java,10th,52.9,22,7.2,Yes
+Java,Diploma,49.2,7,4.7,No
+DSA,10th,63.7,21,6.9,Yes
+DSA,Degree,60.2,5,7.3,Yes
+Python,Degree,48.8,23,6.6,Yes
+Java,10th,63.8,15,7.3,Yes
+Machine Learning,Diploma,94.9,15,7.1,Yes
+Machine Learning,Degree,87.3,18,6.2,Yes
+DSA,Degree,51.3,8,8.2,Yes
+Machine Learning,Degree,74.5,9,6.2,Yes
+Java,Diploma,56.2,18,4.4,Yes
+DSA,12th,79.5,3,6.1,Yes
+DSA,Degree,38.9,14,5.9,Yes
+Python,Degree,65.0,12,5.5,Yes
+DSA,12th,65.8,9,6.2,Yes
+Web Development,Degree,80.6,15,8.6,Yes
+Machine Learning,10th,92.1,19,6.8,Yes
+DSA,12th,89.6,6,4.3,No
+Java,Degree,55.6,25,8.4,Yes
+DSA,Diploma,87.6,16,4.1,Yes
+Web Development,12th,76.0,25,8.8,Yes
+Python,12th,47.6,1,7.1,Yes
+DSA,10th,70.5,7,6.3,No
+Web Development,12th,73.2,24,7.6,Yes
+Java,Diploma,41.8,1,8.6,Yes
+DSA,Degree,94.3,7,4.4,Yes
+Java,10th,78.9,10,8.3,Yes
+Python,10th,56.9,14,7.3,Yes
+Web Development,10th,88.5,16,4.5,Yes
+DSA,12th,62.4,24,6.6,Yes
+Machine Learning,Degree,64.3,24,7.0,Yes
+Java,10th,52.6,15,5.2,No
+Machine Learning,Degree,56.2,16,8.3,Yes
+Java,Diploma,85.3,11,5.4,Yes
+Web Development,10th,67.5,7,4.4,Yes
+DSA,12th,78.5,21,7.6,Yes
+Python,10th,53.5,13,7.5,Yes
+Machine Learning,Diploma,64.8,17,5.7,Yes
+Machine Learning,Diploma,57.2,15,5.4,No
+Python,12th,54.9,24,6.7,Yes
+Java,12th,48.6,16,5.4,Yes
+Machine Learning,Diploma,96.8,7,5.5,No
+Web Development,10th,79.6,5,5.4,Yes
+Machine Learning,Diploma,78.9,5,7.2,Yes
+Python,10th,71.2,16,6.4,Yes
+Python,Diploma,94.3,16,4.6,Yes
+DSA,10th,71.4,22,4.3,No
+Machine Learning,Diploma,40.4,8,4.6,No
+Machine Learning,12th,83.9,13,6.3,Yes
+Machine Learning,Degree,54.2,20,4.3,Yes
+Python,12th,74.4,9,7.3,Yes
+Java,10th,44.9,14,6.3,Yes
+Web Development,10th,49.6,23,5.4,Yes
+Python,12th,93.2,21,6.9,Yes
+Java,Degree,42.2,8,7.2,Yes
+Java,10th,38.8,10,7.0,Yes
+Web Development,Degree,42.8,23,5.5,Yes
+Web Development,Degree,62.6,20,4.2,Yes
+Web Development,Diploma,36.6,8,8.8,Yes
+Machine Learning,10th,98.0,22,8.1,Yes
+Java,Degree,67.7,15,8.6,Yes
+Machine Learning,Degree,75.0,16,8.8,Yes
+DSA,Diploma,55.2,4,8.3,Yes
+DSA,Diploma,76.7,13,8.1,Yes
+DSA,10th,54.8,11,4.6,No
+Machine Learning,10th,76.4,18,6.3,Yes
+Machine Learning,Diploma,74.2,16,7.1,Yes
+Java,Diploma,69.6,10,6.2,Yes
+Python,10th,96.3,20,8.0,Yes
+Web Development,10th,69.8,3,5.1,Yes
+Python,Degree,94.7,21,8.2,Yes
+Web Development,Diploma,61.2,16,8.9,Yes
+Machine Learning,12th,59.2,20,6.5,Yes
+Python,Diploma,83.7,14,5.7,Yes
+Web Development,10th,52.8,10,8.2,Yes
+DSA,12th,63.1,16,5.7,Yes
+Machine Learning,Degree,63.7,11,8.3,Yes
+Java,Degree,49.7,25,6.1,Yes
+DSA,Degree,59.3,22,8.0,Yes
+Java,Degree,95.8,5,6.5,Yes
+Python,Degree,41.3,15,4.1,Yes
+Java,10th,64.6,9,5.7,Yes
+Python,Diploma,88.7,18,5.9,Yes
+DSA,10th,73.9,8,7.2,Yes
+Java,10th,62.3,4,7.8,Yes
+Python,Degree,45.5,10,8.5,Yes
+Python,Diploma,57.6,14,4.7,Yes
+Machine Learning,12th,45.7,3,7.0,No
+Java,Degree,92.5,5,5.2,Yes
+DSA,Diploma,77.0,15,8.5,Yes
+Java,10th,62.8,12,8.9,Yes
+DSA,Diploma,63.8,10,5.0,Yes
+DSA,10th,49.9,19,5.8,No
+Web Development,10th,96.6,22,6.0,Yes
+Python,Degree,87.5,10,7.9,Yes
+Web Development,12th,75.1,20,5.3,Yes
+Java,10th,91.9,21,4.2,Yes
+Python,Diploma,81.1,3,8.5,Yes
+DSA,12th,47.7,18,8.4,Yes
+Machine Learning,Diploma,87.3,9,8.6,Yes
+Web Development,Diploma,85.7,15,8.8,Yes
+Java,Degree,95.9,18,5.8,Yes
+Python,Diploma,68.8,15,5.8,Yes
+Web Development,Degree,86.8,12,4.5,Yes
+Python,Diploma,92.7,8,7.2,Yes
+DSA,Diploma,75.9,4,4.7,Yes
+Web Development,Degree,42.3,8,8.4,Yes
+DSA,Diploma,77.2,24,7.5,Yes
+Machine Learning,12th,90.8,21,4.5,No
+DSA,Diploma,37.1,12,5.1,No
+Java,Diploma,41.3,22,5.8,Yes
+Web Development,10th,60.1,7,8.8,Yes
+DSA,10th,76.8,21,7.2,Yes
+Python,Diploma,50.3,5,7.9,Yes
+Machine Learning,12th,71.9,8,5.6,No
+Machine Learning,10th,52.5,5,8.9,No
+Java,10th,76.6,1,4.7,No
+Java,Diploma,36.0,9,4.3,Yes
+Machine Learning,10th,82.0,16,6.2,Yes
+Machine Learning,10th,63.5,8,8.7,No
+Machine Learning,Diploma,63.9,1,4.3,No
+DSA,Degree,78.2,16,7.6,Yes
+Python,Diploma,73.3,3,4.6,Yes
+Machine Learning,Diploma,59.0,20,6.7,No
+Machine Learning,Degree,41.2,23,4.6,Yes
+Machine Learning,12th,62.1,8,6.1,Yes
+DSA,Degree,81.0,11,6.1,Yes
+Web Development,12th,78.3,16,4.3,Yes
+Python,Degree,41.1,24,5.9,Yes
+Python,Diploma,77.2,14,5.8,Yes
+DSA,10th,96.0,20,5.6,No
+Machine Learning,12th,44.7,16,5.1,No
+Machine Learning,Diploma,42.2,9,6.9,No
+Machine Learning,10th,73.4,22,8.1,Yes
+Java,Diploma,79.3,10,8.6,Yes
+Java,12th,70.7,13,4.3,Yes
+Python,10th,82.0,7,5.9,Yes
+Java,Diploma,54.6,11,7.9,Yes
+Python,10th,44.8,25,7.1,Yes
+Web Development,Degree,76.7,16,7.0,Yes
+Java,10th,56.7,4,5.4,No
+DSA,Diploma,37.9,13,8.9,Yes
+Java,Diploma,94.6,25,4.7,Yes
+Web Development,10th,35.5,24,6.2,Yes
+Machine Learning,12th,66.5,22,8.0,Yes
+Python,Degree,36.2,3,8.3,Yes
+Machine Learning,Degree,79.7,14,5.4,Yes
+Web Development,12th,85.5,20,6.3,Yes
+Web Development,10th,62.5,4,5.2,Yes
+Machine Learning,10th,59.9,10,7.7,No
+Java,10th,67.2,4,6.7,No
+Web Development,Diploma,80.8,21,8.1,Yes
+Java,Diploma,47.4,20,4.8,Yes
+Python,12th,94.9,21,6.5,Yes
+Machine Learning,Degree,77.9,19,7.2,Yes
+Web Development,Diploma,44.5,3,6.3,Yes
+Web Development,10th,57.2,3,5.6,Yes
+Python,Diploma,87.4,3,7.2,Yes
+Python,Degree,64.2,18,8.8,Yes
+Python,Degree,92.3,19,7.3,Yes
+DSA,12th,95.3,15,4.5,Yes
+Web Development,10th,66.8,6,4.2,Yes
+DSA,12th,57.9,10,5.9,Yes
+Machine Learning,10th,84.7,21,5.7,No
+Machine Learning,Degree,52.9,24,8.3,Yes
+Machine Learning,12th,56.0,19,7.3,Yes
+Web Development,Degree,43.1,23,8.7,Yes
+DSA,Diploma,86.2,22,7.5,Yes
+Machine Learning,10th,75.7,14,6.5,Yes
+Web Development,12th,94.9,11,8.7,Yes
+Java,12th,44.8,10,8.2,Yes
+Machine Learning,10th,76.7,25,7.1,Yes
+Java,12th,46.4,23,7.9,Yes
+Java,Degree,37.8,12,7.4,Yes
+DSA,Diploma,82.4,15,5.2,Yes
+DSA,12th,58.2,19,8.9,Yes
+Web Development,Degree,66.7,14,8.8,Yes
+Machine Learning,12th,90.0,2,7.2,Yes
+Machine Learning,10th,79.8,17,8.3,Yes
+Java,Diploma,63.3,17,4.7,Yes
+Java,Degree,90.7,1,6.1,Yes
+Web Development,12th,59.3,3,5.9,Yes
+Python,Diploma,84.9,5,4.2,Yes
+DSA,12th,82.8,16,6.2,Yes
+Python,10th,51.1,5,6.7,Yes
+Machine Learning,Degree,42.0,10,5.2,No
+Java,Degree,75.3,20,6.3,Yes
+DSA,10th,74.8,19,5.2,No
+DSA,10th,73.7,8,6.9,Yes
+Python,Diploma,39.3,17,6.7,Yes
+Machine Learning,10th,59.6,16,4.2,No
+Web Development,Diploma,82.1,12,7.9,Yes
+Python,Diploma,43.4,12,6.7,Yes
+Java,Degree,96.8,16,7.2,Yes
+Python,Degree,37.3,7,4.2,No
+Python,Diploma,93.8,17,6.0,Yes
+DSA,Diploma,37.3,21,5.0,No
+Python,Diploma,52.2,12,6.2,Yes
+DSA,Degree,56.4,6,6.5,Yes
+Machine Learning,Diploma,85.5,24,6.1,Yes
+Java,Diploma,55.2,3,5.6,No
+DSA,Degree,45.5,15,5.8,No
+Web Development,Degree,52.3,2,4.4,Yes
+Web Development,12th,95.0,5,8.2,Yes
+DSA,10th,43.0,8,7.9,No
+DSA,10th,73.1,22,6.2,Yes
+DSA,10th,71.2,17,5.8,No
+Web Development,12th,95.5,1,7.7,Yes
+DSA,10th,51.5,9,7.5,No
+Machine Learning,Diploma,78.7,16,5.0,No
+Python,Degree,45.9,23,6.2,Yes
+Web Development,Diploma,79.7,18,6.7,Yes
+Java,12th,85.0,17,5.1,Yes
+Java,12th,84.8,1,5.8,Yes
+DSA,12th,73.6,3,4.3,No
+DSA,Degree,83.5,19,4.4,Yes
+Python,Degree,64.3,17,5.7,Yes
+Machine Learning,12th,83.4,5,6.2,Yes
+Python,10th,67.6,10,4.8,Yes
+Java,Diploma,94.7,17,8.5,Yes
+Web Development,12th,75.0,18,5.4,Yes
+Machine Learning,10th,66.7,6,7.0,Yes
+Java,Diploma,88.1,19,4.2,Yes
+Python,10th,94.8,25,6.9,Yes
+Machine Learning,Degree,73.9,1,6.5,Yes
+Web Development,Diploma,65.4,22,6.0,Yes
+Python,12th,62.7,16,6.3,Yes
+Java,Diploma,89.3,11,7.7,Yes
+DSA,12th,82.9,17,6.8,Yes
+DSA,10th,51.9,8,4.7,No
+DSA,Degree,50.6,6,8.1,Yes
+Web Development,12th,83.1,16,9.0,Yes
+Web Development,Degree,36.5,13,6.5,Yes
+Java,Diploma,38.1,10,6.5,Yes
+DSA,Diploma,68.8,4,6.2,Yes
+Web Development,Degree,58.1,13,4.3,Yes
+Web Development,Diploma,39.6,17,6.3,Yes
+Machine Learning,10th,43.1,4,6.0,No
+Web Development,Diploma,82.6,7,7.0,Yes
+Python,10th,37.5,23,5.7,No
+DSA,12th,73.2,17,4.7,Yes
+Web Development,12th,59.8,20,7.7,Yes
+Web Development,Degree,79.7,10,6.4,Yes
+Web Development,10th,96.7,19,5.5,Yes
+Python,Degree,51.7,21,7.9,Yes
+Machine Learning,12th,80.4,19,6.4,Yes
+Machine Learning,Degree,44.3,22,5.2,Yes
+Python,12th,36.2,11,6.1,Yes
+Java,Degree,66.6,20,8.6,Yes
+Python,12th,67.7,18,5.6,Yes
+Machine Learning,Degree,54.8,6,6.3,Yes
+Machine Learning,Diploma,77.6,24,7.4,Yes
+Web Development,Degree,47.1,8,5.4,Yes
+Web Development,Diploma,79.4,23,7.5,Yes
+Web Development,Diploma,53.1,19,7.4,Yes
+DSA,Diploma,95.1,5,5.5,No
+Python,Diploma,93.2,21,5.3,Yes
+Java,Diploma,93.8,23,5.4,Yes
+Machine Learning,12th,50.3,22,8.5,No
+Java,10th,41.3,11,7.6,No
+Java,10th,95.8,6,6.0,Yes
+DSA,Degree,76.0,25,8.8,Yes
+Python,10th,76.1,8,6.7,Yes
+Python,12th,61.3,6,8.7,Yes
+DSA,Degree,46.7,24,8.8,Yes
+Python,10th,53.8,20,4.5,Yes
+Web Development,Degree,97.3,18,6.6,Yes
+Java,Degree,52.2,4,5.7,Yes
+Web Development,12th,35.9,11,8.0,Yes
+Java,12th,73.5,21,8.5,Yes
+Machine Learning,Diploma,40.5,22,4.5,No
+DSA,Diploma,94.0,1,5.3,No
+Web Development,Diploma,54.0,24,6.9,Yes
+Web Development,12th,38.9,4,6.3,Yes
+Machine Learning,Diploma,78.5,21,8.6,Yes
+Machine Learning,12th,48.8,5,6.4,No
+Machine Learning,Diploma,61.2,18,8.6,Yes
+Java,12th,77.9,20,8.4,Yes
+DSA,Diploma,39.9,19,4.6,Yes
+Machine Learning,12th,71.1,5,4.8,No
+DSA,10th,77.9,23,6.9,Yes
+Machine Learning,Degree,85.9,15,4.7,Yes
+Machine Learning,10th,70.2,22,8.0,Yes
+DSA,Diploma,86.4,24,5.1,Yes
+DSA,Diploma,79.1,18,9.0,Yes
+Python,Degree,37.0,14,4.9,No
+DSA,Diploma,97.5,13,6.2,Yes
+DSA,Degree,40.1,22,8.4,Yes
+Web Development,10th,46.2,18,6.0,Yes
+Java,10th,82.6,10,6.3,Yes
+DSA,Degree,86.9,8,6.3,Yes
+Java,10th,37.0,22,6.1,Yes
+Python,12th,48.0,4,7.0,Yes
+Python,12th,81.7,13,6.2,Yes
+Python,12th,66.7,10,5.2,Yes
+Machine Learning,Diploma,71.4,25,7.4,Yes
+Web Development,12th,97.1,17,5.1,Yes
+Python,12th,74.4,14,6.8,Yes
+Web Development,Degree,84.5,11,7.5,Yes
+Web Development,Degree,46.6,18,6.4,Yes
+Web Development,12th,85.8,2,6.8,Yes
+Machine Learning,12th,59.5,9,5.0,No
+DSA,Diploma,40.8,24,8.1,Yes
+DSA,10th,90.0,7,8.0,Yes
+Machine Learning,12th,65.2,11,5.5,Yes
+Java,12th,95.6,4,7.7,Yes
+Java,12th,60.0,8,6.8,Yes
+DSA,Degree,68.6,12,5.5,Yes
+DSA,Degree,41.2,24,6.3,Yes
+Java,Diploma,54.7,2,6.8,Yes
+Java,10th,51.4,19,6.9,Yes
+Java,12th,55.8,13,6.8,Yes
+Machine Learning,Diploma,51.2,16,8.8,Yes
+DSA,Degree,45.6,12,4.8,Yes
+DSA,12th,92.8,18,9.0,Yes
+Machine Learning,10th,87.9,3,8.7,Yes
+Python,Degree,43.7,21,5.2,Yes
+Python,12th,66.9,12,4.3,Yes
+Machine Learning,Degree,76.5,1,4.0,Yes
+Python,10th,68.4,9,6.7,Yes
+Machine Learning,Degree,85.8,6,4.5,No
+Java,12th,47.1,17,5.3,No
+DSA,10th,58.5,13,6.3,Yes
+Java,Diploma,78.1,3,7.3,Yes
+Python,10th,60.5,13,6.8,Yes
+Python,12th,40.2,14,7.2,Yes
+Python,10th,49.5,23,8.4,Yes
+Python,10th,78.1,9,8.5,Yes
+Python,12th,93.5,11,4.1,Yes
+Java,Degree,93.5,10,4.8,Yes
+DSA,Diploma,59.2,24,4.7,Yes
+Python,Diploma,38.4,14,5.2,No
+Machine Learning,Degree,96.0,11,4.1,Yes
+DSA,Degree,49.4,18,8.7,Yes
+Machine Learning,Degree,40.4,20,5.5,No
+Python,10th,51.9,13,7.6,Yes
+DSA,Diploma,57.7,3,4.0,No
+Web Development,Diploma,41.4,3,4.9,Yes
+Machine Learning,Degree,41.5,3,5.8,No
+Machine Learning,Diploma,89.4,1,5.5,No
+Python,12th,71.0,6,7.4,Yes
+Web Development,Diploma,51.9,5,4.3,Yes
+DSA,Diploma,65.5,3,5.8,Yes
+DSA,12th,63.8,5,5.5,Yes
+Web Development,Degree,85.7,11,6.2,Yes
+Machine Learning,12th,53.9,20,8.7,No
+Web Development,12th,95.8,11,5.5,Yes
+DSA,12th,55.5,9,8.1,Yes
+Python,12th,72.3,18,4.9,Yes
+Python,Degree,94.4,7,6.2,Yes
+Python,Degree,77.4,5,7.2,Yes
+Java,Degree,84.7,3,6.2,Yes
+Machine Learning,Degree,68.7,23,6.1,Yes
+Web Development,10th,41.9,8,7.3,Yes
+Machine Learning,10th,70.5,21,7.4,Yes
+Web Development,Degree,41.7,4,5.3,Yes
+Machine Learning,12th,63.1,13,6.3,Yes
+Machine Learning,12th,56.7,1,6.4,No
+Python,10th,87.4,24,4.7,Yes
+DSA,12th,67.8,12,6.4,Yes
+DSA,Diploma,39.2,2,8.1,No
+Web Development,10th,77.7,6,8.6,Yes
+Machine Learning,12th,69.8,11,6.8,Yes
+Java,Degree,74.7,6,7.2,Yes
+Python,12th,63.3,14,5.9,Yes
+Java,Diploma,82.4,3,6.9,Yes
+Machine Learning,12th,58.0,7,6.3,No
+DSA,Diploma,72.6,20,6.0,Yes
+Web Development,Degree,73.9,22,7.5,Yes
+Machine Learning,10th,77.3,11,4.6,No
+Java,Diploma,78.7,17,5.9,Yes
+Machine Learning,Degree,61.7,16,7.2,Yes
+Java,12th,65.8,5,4.9,Yes
+Machine Learning,10th,89.5,1,6.4,No
+DSA,Degree,60.8,16,6.1,Yes
+DSA,12th,40.2,1,8.0,No
+Python,Diploma,49.2,10,4.8,Yes
+DSA,10th,71.1,9,7.9,Yes
+Web Development,10th,82.9,15,6.7,Yes
+Python,12th,53.8,2,6.2,Yes
+Python,Degree,89.5,4,7.9,Yes
+Machine Learning,Diploma,89.2,20,7.2,Yes
+Java,12th,86.3,2,6.9,Yes
+Machine Learning,12th,55.4,23,5.5,No
+Machine Learning,10th,43.5,25,7.9,Yes
+Web Development,12th,79.2,5,5.2,Yes
+Java,Degree,65.8,19,7.2,Yes
+DSA,Degree,39.8,25,4.5,Yes
+Web Development,Diploma,63.6,16,5.6,Yes
+Python,Degree,75.0,23,5.8,Yes
+Machine Learning,Degree,48.7,14,8.1,Yes
+Web Development,Diploma,56.3,19,4.7,Yes
+Web Development,10th,37.9,21,7.9,Yes
+Python,12th,62.8,1,9.0,Yes
+Java,Diploma,45.0,9,4.5,No
+Python,Diploma,76.9,21,4.8,Yes
+Web Development,12th,62.0,3,7.5,Yes
+DSA,10th,43.4,8,6.6,No
+Python,Diploma,86.5,14,7.5,Yes
+Java,Degree,40.6,4,4.5,No
+Web Development,12th,59.1,25,8.4,Yes
+Java,10th,68.4,1,7.1,No
+Web Development,12th,74.6,5,8.6,Yes
+DSA,12th,40.5,4,4.7,No
+DSA,Diploma,95.7,11,8.0,Yes
+Python,12th,69.9,20,7.6,Yes
+Python,Diploma,47.9,20,6.5,Yes
+Web Development,10th,84.4,8,6.5,Yes
+DSA,10th,68.3,1,8.9,Yes
+Java,Degree,89.2,19,6.1,Yes
+Java,Degree,95.1,25,4.4,Yes
+Python,Diploma,48.6,2,8.7,Yes
+Web Development,Degree,61.7,13,4.4,Yes
+Machine Learning,12th,52.5,10,4.4,No
+Java,Diploma,59.6,21,7.8,Yes
+Python,Diploma,79.0,24,8.8,Yes
+Java,10th,93.3,4,6.3,Yes
+Web Development,12th,42.5,23,4.7,Yes
+DSA,Diploma,67.9,24,5.3,Yes
+Web Development,10th,83.6,1,5.7,No
+Machine Learning,10th,51.6,19,7.1,No
+Machine Learning,Diploma,38.5,19,4.8,No
+Python,10th,49.4,17,4.0,Yes
+Python,12th,37.9,12,5.9,No
+Python,Degree,49.1,8,6.1,Yes
+Web Development,10th,71.0,4,6.5,Yes
+Java,12th,85.7,2,8.8,Yes
+DSA,Diploma,83.7,10,5.6,Yes
+Python,Diploma,47.6,19,7.9,Yes
+Java,Degree,58.2,16,9.0,Yes
+Machine Learning,12th,44.5,14,4.1,No
+Python,Diploma,35.1,22,5.9,Yes
+Web Development,10th,47.9,8,6.1,Yes
+Java,Diploma,40.9,8,8.5,Yes
+Web Development,Degree,96.4,3,6.9,Yes
+DSA,10th,72.3,2,6.2,Yes
+Java,Diploma,51.4,11,8.6,Yes
+Web Development,Diploma,63.5,8,4.4,Yes
+Machine Learning,10th,44.8,6,6.2,No
+Python,Diploma,95.8,7,6.3,Yes
+Python,10th,44.9,22,5.5,Yes
+Machine Learning,10th,48.5,11,4.7,No
+Web Development,Degree,67.3,22,5.5,Yes
+Java,10th,95.0,15,6.8,Yes
+Python,Degree,41.4,5,4.6,Yes
+Java,12th,47.5,13,5.9,Yes
+Python,Diploma,92.8,3,4.1,Yes
+DSA,12th,40.8,11,4.6,Yes
+Python,12th,93.2,14,8.1,Yes
+Python,Degree,78.0,6,5.8,Yes
+Web Development,Diploma,63.1,5,4.2,Yes
+Java,Diploma,66.4,18,6.4,Yes
+DSA,12th,61.4,21,8.4,Yes
+Machine Learning,10th,97.3,23,5.8,Yes
+DSA,Diploma,92.5,17,5.6,Yes
+Python,Diploma,72.6,1,8.5,Yes
+Python,Degree,68.4,25,6.9,Yes
+Java,10th,50.6,8,5.3,Yes
+Python,12th,71.3,13,5.8,Yes
+Java,12th,49.9,11,8.0,Yes
+Machine Learning,10th,79.3,12,8.7,Yes
+Machine Learning,12th,87.7,16,6.7,Yes
+Python,10th,38.5,20,5.1,Yes
+Python,Diploma,92.8,7,8.0,Yes
+Java,Diploma,38.8,5,6.9,Yes
+Python,Diploma,95.5,12,7.5,Yes
+Machine Learning,10th,56.2,11,4.7,No
+DSA,Degree,75.9,6,7.5,Yes
+Machine Learning,Diploma,49.1,19,8.1,No
+Web Development,12th,46.2,1,8.7,Yes
+DSA,10th,46.5,11,8.6,Yes
+Java,10th,94.0,5,5.7,No
+Web Development,Diploma,45.6,3,8.1,Yes
+Web Development,Degree,35.7,7,5.2,Yes
+Web Development,10th,80.4,2,5.9,Yes
+Java,Degree,66.1,13,5.8,Yes
+DSA,12th,45.2,3,8.0,No
+Python,Diploma,51.5,4,4.4,Yes
+DSA,12th,81.1,18,8.7,Yes
+Web Development,Degree,79.4,14,8.7,Yes
+DSA,12th,38.4,11,5.0,No
+Machine Learning,Diploma,76.6,10,5.2,No
+Machine Learning,Degree,44.7,12,4.0,No
+Machine Learning,Degree,47.6,1,5.0,No
+Python,Degree,88.2,10,7.9,Yes
+Web Development,10th,75.4,13,4.9,Yes
+Web Development,12th,63.1,9,6.2,Yes
+Web Development,10th,44.5,23,7.3,Yes
+Web Development,Degree,96.2,19,5.1,Yes
+DSA,Degree,95.8,22,8.3,Yes
+Java,Degree,53.8,13,8.5,Yes
+Machine Learning,12th,42.6,25,6.2,Yes
+Java,12th,85.9,5,4.2,No
+DSA,12th,97.8,21,4.7,Yes
+Web Development,10th,40.5,18,6.0,Yes
+Web Development,Degree,92.8,1,7.9,Yes
+Machine Learning,Degree,42.1,5,4.7,No
+Python,10th,70.4,4,7.9,Yes
+Web Development,Degree,51.6,21,6.4,Yes
+Python,12th,52.4,5,7.1,Yes
+DSA,10th,59.9,11,7.5,Yes
+DSA,Diploma,91.5,1,5.7,Yes
+Web Development,Diploma,88.1,23,7.4,Yes
+Java,12th,53.9,24,6.2,Yes
+Web Development,Degree,73.1,3,4.9,Yes
+DSA,Degree,82.8,12,8.1,Yes
+Java,10th,54.6,17,6.0,Yes
+Machine Learning,10th,45.9,7,8.2,No
+DSA,10th,92.8,23,5.0,No
+DSA,Degree,75.0,4,7.4,Yes
+DSA,Degree,46.2,16,6.9,Yes
+Java,Diploma,82.2,23,4.5,Yes
+Python,12th,88.8,25,8.8,Yes
+Java,12th,52.0,14,6.6,Yes
+Python,Degree,92.4,21,4.9,Yes
+Java,Diploma,73.3,10,7.6,Yes
+Web Development,Degree,91.4,12,6.3,Yes
+Web Development,Degree,71.8,1,6.6,Yes
+Web Development,Diploma,53.8,4,6.4,Yes
+Web Development,Diploma,89.3,9,7.3,Yes
+Web Development,12th,44.4,25,5.2,Yes
+Machine Learning,Degree,76.6,22,4.7,Yes
+DSA,Diploma,51.3,14,6.0,Yes
+Machine Learning,12th,56.6,23,5.1,No
+DSA,Diploma,67.0,6,8.2,Yes
+Java,Diploma,41.1,5,7.7,Yes
+Machine Learning,12th,94.7,11,7.3,Yes
+Java,Diploma,61.5,11,5.9,Yes
+DSA,10th,64.6,21,6.9,Yes
+Python,Degree,91.0,17,4.6,Yes
+Machine Learning,Diploma,61.0,5,4.7,No
+DSA,Degree,44.0,23,4.9,No
+Web Development,12th,54.7,2,4.0,No
+Java,12th,65.8,25,7.9,Yes
+DSA,Degree,60.4,16,5.9,Yes
+Java,Diploma,94.9,11,7.8,Yes
+Python,10th,74.5,8,5.1,Yes
+Web Development,12th,41.5,17,6.9,Yes
+Python,Diploma,94.8,15,7.6,Yes
+Web Development,Degree,90.9,5,5.7,Yes
+Web Development,12th,45.4,13,4.1,Yes
+Java,12th,81.2,19,6.5,Yes
+Python,Degree,90.2,9,7.9,Yes
+Machine Learning,10th,76.7,21,8.2,Yes
+Python,Degree,63.0,4,6.7,Yes
+Java,12th,78.8,21,4.0,Yes
+Python,Diploma,74.2,23,4.7,Yes
+Python,10th,52.8,4,6.5,Yes
+Web Development,12th,57.5,14,5.5,Yes
+DSA,12th,78.4,16,5.7,Yes
+Python,10th,87.6,22,6.5,Yes
+Machine Learning,10th,80.6,4,8.5,Yes
+DSA,Diploma,51.6,2,4.5,No
+Python,Diploma,57.7,22,5.6,Yes
+Python,10th,35.6,5,7.3,Yes
+Web Development,Degree,95.2,9,8.4,Yes
+Web Development,12th,42.2,13,8.8,Yes
+DSA,Degree,85.4,21,8.4,Yes
+Java,10th,96.8,6,4.5,Yes
+DSA,Degree,46.4,13,7.9,Yes
+Java,Degree,93.0,4,8.4,Yes
+Python,Diploma,76.3,1,7.5,Yes
+Machine Learning,12th,96.6,22,8.4,Yes
+Machine Learning,10th,62.3,24,5.2,No
+DSA,12th,87.9,18,8.5,Yes
+Python,12th,66.9,16,8.3,Yes
+Python,Degree,55.2,11,8.9,Yes
+Java,Degree,60.4,8,4.4,Yes
+Machine Learning,Degree,40.5,16,6.2,Yes
+DSA,10th,41.5,14,4.2,No
+Python,Diploma,91.1,18,5.0,Yes
+Web Development,Diploma,87.0,8,8.2,Yes
+Machine Learning,Degree,80.1,12,7.6,Yes
+Java,10th,56.5,21,8.8,Yes
+Machine Learning,Diploma,79.2,2,8.5,No
+DSA,10th,51.0,7,4.9,No
+DSA,12th,63.8,7,7.6,Yes
+DSA,10th,93.4,22,6.9,Yes
+DSA,Degree,76.5,17,4.7,Yes
+Machine Learning,10th,69.9,14,8.2,Yes
+Machine Learning,12th,78.6,6,7.7,No
+DSA,Diploma,66.8,13,6.1,Yes
+Java,Diploma,60.1,11,8.9,Yes
+Java,12th,61.0,23,8.4,Yes
+Machine Learning,Diploma,79.8,18,7.2,Yes
+Machine Learning,Diploma,78.3,22,4.7,Yes
+Java,Diploma,79.8,25,5.8,Yes
+Machine Learning,Degree,77.5,18,5.4,Yes
+Python,10th,36.6,5,4.3,No
+Web Development,12th,97.0,22,5.3,Yes
+Web Development,12th,82.5,2,5.8,No
+Machine Learning,12th,81.8,18,5.9,Yes
+Web Development,10th,93.4,13,6.1,Yes
+Web Development,10th,35.8,9,5.0,Yes
+DSA,12th,92.4,23,7.5,Yes
+Machine Learning,12th,83.9,7,5.5,No
+Python,12th,95.6,24,6.6,Yes
+DSA,Diploma,70.1,5,4.8,Yes
+Python,Diploma,64.4,5,4.2,Yes
+Machine Learning,10th,83.7,21,7.1,Yes
+DSA,Diploma,39.6,23,5.6,No
+Java,10th,84.5,6,6.1,Yes
+Python,Diploma,48.9,7,7.3,Yes
+Web Development,12th,94.9,20,6.7,Yes
+Python,10th,77.1,15,5.2,Yes
+Machine Learning,12th,95.4,22,8.4,Yes
+Python,Degree,51.2,24,5.4,Yes
+Web Development,Degree,65.7,10,8.5,Yes
+Machine Learning,10th,94.7,6,8.9,Yes
+Machine Learning,10th,74.5,7,7.4,Yes
+DSA,10th,48.0,23,8.4,Yes
+DSA,10th,82.1,5,4.1,No
+Python,10th,39.6,6,8.0,Yes
+Machine Learning,12th,92.4,14,5.9,Yes
+DSA,Diploma,36.1,22,4.6,No
+Machine Learning,10th,82.6,19,4.2,Yes
+Web Development,10th,53.3,22,5.5,Yes
+DSA,Degree,59.9,22,4.2,Yes
+Java,12th,82.0,18,5.5,Yes
+Web Development,Diploma,95.3,1,6.8,Yes
+Python,10th,35.3,20,6.0,Yes
+Python,Diploma,48.2,24,8.5,Yes
+DSA,12th,45.1,8,7.1,Yes
+Python,12th,77.3,19,8.3,Yes
+Machine Learning,Degree,75.6,3,5.5,No
+Python,12th,80.7,16,8.8,Yes
+Java,10th,53.0,3,8.5,No
+DSA,Diploma,73.8,10,7.5,Yes
+Machine Learning,Diploma,85.9,14,4.8,No
+Java,Degree,52.4,12,4.7,Yes
+DSA,Degree,63.1,25,5.5,Yes
+Java,10th,88.0,5,8.5,No
+Python,10th,91.2,17,7.2,Yes
+Machine Learning,Degree,83.5,7,8.5,Yes
+Machine Learning,Degree,76.2,5,5.8,No
+Machine Learning,Diploma,43.4,17,6.6,No
+Machine Learning,10th,76.7,20,7.4,Yes
+Java,Degree,45.0,19,8.7,Yes
+Java,Degree,94.2,2,5.1,No
+Python,Diploma,58.3,2,7.3,Yes
+Web Development,Degree,64.6,15,8.4,Yes
+Web Development,10th,79.3,17,7.2,Yes
+Web Development,12th,58.7,13,5.8,Yes
+Python,Diploma,58.7,8,6.6,Yes
+Web Development,Degree,84.9,20,4.0,Yes
+DSA,12th,49.5,17,7.2,Yes
+Java,12th,57.8,23,8.1,Yes
+DSA,Diploma,80.4,16,7.4,Yes
+Machine Learning,12th,75.8,14,4.1,No
+Machine Learning,12th,43.5,17,4.2,No
+Python,12th,51.3,6,6.6,Yes
+Machine Learning,10th,90.3,24,7.3,Yes
+Python,12th,63.3,16,8.3,Yes
+DSA,12th,85.1,25,4.9,Yes
+Web Development,12th,80.6,11,8.6,Yes
+Python,12th,58.8,5,4.5,Yes
+Machine Learning,Degree,87.1,20,4.5,Yes
+Machine Learning,10th,90.3,18,6.5,Yes
+DSA,12th,91.8,18,8.1,Yes
+DSA,Degree,58.3,2,7.5,Yes
+DSA,Degree,57.1,24,8.5,Yes
+Machine Learning,10th,61.8,9,6.4,No
+Python,Diploma,72.7,18,6.0,Yes
+Python,10th,67.7,13,7.3,Yes
+Web Development,Degree,57.8,5,6.1,Yes
+Web Development,Degree,70.6,20,5.4,Yes
+Java,Degree,69.8,18,6.4,Yes
+Machine Learning,Degree,51.0,10,6.9,Yes
+DSA,12th,88.9,22,4.6,Yes
+Java,10th,48.5,13,7.9,Yes
+Machine Learning,10th,45.1,21,4.0,No
+Java,Degree,93.3,14,4.4,Yes
+Web Development,10th,73.4,24,5.9,Yes
+Machine Learning,Diploma,79.8,20,4.3,Yes
+Java,Degree,62.7,7,8.3,Yes
+Machine Learning,Diploma,47.3,20,6.6,Yes
+Machine Learning,12th,77.5,12,5.2,No
+Java,10th,97.8,25,6.0,Yes
+DSA,12th,67.6,24,7.5,Yes
+Machine Learning,Diploma,80.7,18,8.6,Yes
+Web Development,12th,73.2,7,6.3,Yes
+Python,Diploma,46.0,17,4.5,Yes
+Web Development,Diploma,94.7,17,8.8,Yes
+Machine Learning,Diploma,78.7,13,6.8,Yes
+Web Development,Degree,77.9,19,8.3,Yes
+Web Development,10th,59.1,8,7.4,Yes
+Web Development,Degree,95.2,17,6.7,Yes
+Web Development,12th,53.1,13,7.4,Yes
+Python,12th,65.0,12,5.1,Yes
+Java,12th,66.4,7,5.2,Yes
+Web Development,12th,49.4,8,8.2,Yes
+Python,10th,93.0,22,8.8,Yes
+Python,10th,88.4,12,7.1,Yes
+Machine Learning,Diploma,65.9,25,8.6,Yes
+Java,12th,38.4,14,6.4,Yes
+Machine Learning,Diploma,59.8,22,7.9,No
+Python,Degree,54.9,1,4.1,No
+Machine Learning,10th,55.5,20,8.3,No
+Web Development,12th,52.0,20,5.7,Yes
+DSA,12th,61.4,25,5.9,Yes
+Web Development,Degree,46.3,5,8.9,Yes
+Python,Diploma,85.7,18,6.2,Yes
+Java,12th,64.8,1,4.9,No
+Machine Learning,Diploma,84.5,10,5.3,Yes
+Python,Degree,41.2,6,4.3,Yes
+DSA,10th,63.3,11,5.3,No
+Machine Learning,Diploma,56.7,14,4.6,No
+Machine Learning,12th,71.3,21,7.2,Yes
+Web Development,Diploma,55.5,17,6.4,Yes
+Python,Degree,73.7,15,7.2,Yes
+Java,Diploma,61.6,20,6.9,Yes
+Python,10th,45.2,8,5.6,Yes
+Web Development,Degree,52.1,15,7.9,Yes
+Machine Learning,Degree,61.1,6,8.3,Yes
+Java,Diploma,94.2,23,7.7,Yes
+DSA,10th,41.0,16,6.7,No
+DSA,10th,41.5,20,4.8,No
+DSA,Diploma,49.4,24,5.4,Yes
+Java,12th,36.8,22,5.8,Yes
+DSA,Degree,96.4,18,8.7,Yes
+Java,12th,72.2,15,7.2,Yes
+Machine Learning,Degree,68.0,21,6.7,Yes
+DSA,12th,85.7,15,5.5,Yes
+Java,Diploma,35.7,17,8.1,Yes
+Web Development,Diploma,64.6,1,7.4,Yes
+DSA,Diploma,35.6,14,8.0,Yes
+Python,Diploma,46.9,18,6.2,Yes
+DSA,Degree,48.9,3,6.1,No
+Machine Learning,Diploma,52.9,24,6.7,No
+Java,10th,46.5,10,4.6,No
+DSA,Diploma,79.1,16,4.9,Yes
+Python,10th,46.7,4,5.4,Yes
+DSA,10th,49.7,5,4.1,No
+DSA,Diploma,84.5,16,9.0,Yes
+Python,Diploma,40.1,25,8.8,Yes
+DSA,10th,69.2,6,5.0,No
+DSA,10th,42.7,25,7.6,No
+DSA,12th,81.5,2,5.0,Yes
+Python,12th,64.8,22,8.8,Yes
+Java,10th,81.9,18,6.6,Yes
+Web Development,12th,57.7,2,8.3,Yes
+Python,12th,74.9,11,4.1,Yes
+Machine Learning,10th,59.9,8,4.0,No
+DSA,12th,58.4,3,5.2,No
+Machine Learning,Diploma,93.6,25,7.1,Yes
+Java,10th,42.9,8,5.6,No
+Web Development,Degree,81.2,1,7.4,Yes
+Java,Diploma,91.6,16,7.5,Yes
+Machine Learning,Degree,47.0,6,6.7,No
+DSA,Diploma,89.7,20,8.6,Yes
+Python,12th,63.3,9,6.7,Yes
+Machine Learning,Degree,81.2,1,7.1,Yes
+Machine Learning,12th,55.2,3,7.3,No
+DSA,12th,68.0,16,7.8,Yes
+Web Development,Diploma,60.8,11,4.6,Yes
+Python,10th,87.6,5,4.9,Yes
+Python,Degree,47.1,2,6.9,Yes
+DSA,Diploma,38.1,8,7.0,Yes
+Java,Degree,93.5,3,6.3,Yes
+Web Development,Degree,86.8,23,4.3,Yes
+Machine Learning,10th,81.3,10,4.4,No
+Machine Learning,10th,41.4,8,6.7,No
+Machine Learning,12th,70.9,6,6.8,Yes
+Python,Diploma,77.5,23,7.3,Yes
+Java,12th,69.6,17,5.7,Yes
+Machine Learning,Degree,93.8,11,6.8,Yes
+Web Development,Degree,83.1,14,8.1,Yes
+Java,12th,58.6,18,8.6,Yes
+DSA,Degree,95.5,1,7.6,Yes
+Machine Learning,10th,67.6,10,4.0,Yes
+Java,Diploma,36.4,23,8.1,Yes
+Machine Learning,12th,40.9,15,5.8,No
+Web Development,12th,49.7,10,4.5,Yes
+Java,10th,80.6,16,4.9,Yes
+Machine Learning,10th,72.5,10,4.2,Yes
+DSA,10th,84.1,25,5.7,Yes
+DSA,Degree,93.6,4,8.3,Yes
+Machine Learning,10th,74.9,21,5.9,No
+Python,Diploma,69.0,5,5.6,Yes
+Java,10th,77.4,13,8.9,Yes
+Machine Learning,10th,49.0,10,7.9,No
+Web Development,10th,65.0,24,4.2,Yes
+Python,Degree,66.6,25,7.5,Yes
+DSA,12th,65.7,21,6.9,Yes
+Machine Learning,12th,50.3,9,7.9,No
+Machine Learning,10th,42.1,14,6.1,No
+Web Development,Diploma,72.4,1,7.8,Yes
+Web Development,Degree,74.3,15,4.2,Yes
+Java,Diploma,44.8,24,8.3,Yes
+Python,12th,94.8,5,8.3,Yes
+Python,Diploma,78.7,4,5.5,Yes
+Web Development,12th,81.6,7,5.0,Yes
+Web Development,Degree,74.3,5,7.5,Yes
+DSA,10th,51.1,2,5.4,No
+Machine Learning,Diploma,38.3,21,8.7,No
+Web Development,Diploma,89.4,1,5.5,Yes
+DSA,12th,96.7,17,8.9,Yes
+Web Development,Degree,89.6,18,4.4,Yes
+DSA,10th,37.5,17,5.5,No
+Java,10th,56.8,12,5.8,No
+Machine Learning,Diploma,86.1,21,5.3,No
+Python,Diploma,49.2,11,8.5,Yes
+Python,Degree,67.8,22,7.1,Yes
+Java,Degree,50.1,5,6.1,Yes
+Machine Learning,Diploma,63.3,5,5.0,No
+Machine Learning,12th,89.3,10,7.4,Yes
+Java,Degree,97.7,25,4.7,Yes
+Java,Diploma,39.3,18,8.7,Yes
+Web Development,12th,80.8,25,5.6,Yes
+DSA,Diploma,62.9,21,8.7,Yes
+Java,10th,43.3,1,7.8,No
+Web Development,12th,72.6,8,7.4,Yes
+DSA,12th,66.6,20,6.3,Yes
+Java,Degree,66.0,5,4.8,No
+DSA,10th,93.3,14,5.1,Yes
+Java,12th,39.2,15,8.3,Yes
+Web Development,Degree,90.9,14,6.0,Yes
+DSA,Diploma,59.8,24,6.9,Yes
+Python,10th,63.5,2,8.4,Yes
+Machine Learning,Degree,97.0,2,6.8,Yes
+Python,12th,53.3,13,8.4,Yes
+Web Development,Degree,45.5,10,7.1,Yes
+Machine Learning,12th,64.2,21,6.3,Yes
+Python,12th,84.1,23,6.7,Yes
+Web Development,Degree,36.6,15,7.0,Yes
+Java,Degree,40.7,11,7.5,Yes
+Java,10th,40.7,23,6.2,No
+Machine Learning,Degree,80.8,17,7.1,Yes
+Machine Learning,Degree,37.8,6,8.6,Yes
+Java,12th,89.7,6,7.8,Yes
+Web Development,Diploma,81.0,15,5.4,Yes
+Java,12th,35.2,25,5.3,No
+DSA,10th,73.3,16,5.2,Yes
+DSA,Degree,60.8,3,7.0,Yes
+Machine Learning,Diploma,74.0,18,8.1,Yes
+Java,12th,38.5,12,4.2,Yes
+Machine Learning,Diploma,55.9,3,4.2,No
+Java,12th,77.3,20,7.3,Yes
+Machine Learning,12th,95.9,24,6.9,Yes
+Python,Diploma,55.3,13,8.1,Yes
+Machine Learning,10th,53.4,5,4.6,No
+Web Development,Degree,68.1,23,5.0,Yes
+Machine Learning,10th,65.5,23,7.0,Yes
+Web Development,Degree,73.4,11,5.3,Yes
+Machine Learning,Diploma,93.4,20,6.8,Yes
+DSA,Degree,85.9,20,5.2,Yes
+Java,10th,42.4,15,7.1,No
+Java,Degree,61.1,11,5.7,Yes
+Java,10th,75.4,23,5.4,Yes
+Web Development,Diploma,66.9,11,7.8,Yes
+Web Development,Diploma,60.0,19,7.1,Yes
+Java,12th,55.8,11,8.6,Yes
+DSA,10th,75.7,16,4.8,No
+Machine Learning,Diploma,64.1,14,8.6,Yes
+Machine Learning,Diploma,70.6,22,5.6,Yes
+Java,Diploma,85.4,12,4.3,Yes
+Python,Diploma,97.0,21,6.7,Yes
+Machine Learning,Degree,46.8,4,8.3,Yes
+Web Development,10th,52.1,3,6.5,Yes
+DSA,Diploma,48.6,10,4.9,No
+Python,12th,92.5,15,6.5,Yes
+Machine Learning,12th,47.0,16,7.7,Yes
+Web Development,12th,83.5,4,8.1,Yes
+Java,12th,80.6,15,5.9,Yes
+Python,10th,54.6,2,7.4,Yes
+Python,Diploma,64.4,2,4.5,Yes
+Web Development,10th,71.4,10,7.2,Yes
+Java,12th,53.1,18,5.6,Yes
+Python,Diploma,44.4,9,4.6,Yes
+Machine Learning,10th,48.0,12,6.7,No
+Web Development,12th,45.8,10,7.1,Yes
+DSA,10th,43.2,16,8.5,No
+DSA,10th,40.4,13,4.9,No
+Machine Learning,Degree,73.8,10,5.7,Yes
+Machine Learning,10th,96.3,25,7.8,Yes
+Python,Degree,41.1,10,7.4,Yes
+DSA,Degree,49.6,8,4.7,Yes
+Web Development,Diploma,59.7,23,8.6,Yes
+Web Development,Degree,65.7,3,6.4,Yes
+DSA,12th,52.8,12,7.0,Yes
+Python,Degree,86.5,4,5.6,Yes
+Web Development,Degree,60.3,14,5.2,Yes
+Java,Degree,59.2,11,5.0,Yes
+DSA,Degree,70.7,11,6.7,Yes
+Python,Degree,42.2,20,6.3,Yes
+DSA,12th,54.4,13,4.3,No
+Machine Learning,Degree,55.6,21,7.3,Yes
+Java,10th,82.7,22,4.7,Yes
+DSA,Degree,47.3,22,8.4,Yes
+Web Development,Degree,80.2,12,9.0,Yes
+Machine Learning,Degree,88.4,10,4.3,Yes
+Python,10th,79.3,12,4.5,Yes
+Python,12th,62.2,19,6.0,Yes
+DSA,Degree,59.0,18,5.1,Yes
+Java,12th,70.0,12,8.2,Yes
+Java,12th,35.7,21,4.1,Yes
+DSA,Degree,96.4,5,4.4,Yes
+DSA,Degree,91.3,23,7.0,Yes
+Java,Degree,67.1,18,8.1,Yes
+Java,12th,61.8,1,6.9,Yes
+Java,Diploma,60.9,18,6.9,Yes
+Python,Degree,79.4,4,6.9,Yes
+Python,12th,81.0,17,8.9,Yes
+Web Development,Degree,67.6,17,8.4,Yes
+DSA,10th,78.1,18,8.0,Yes
+Python,Diploma,68.7,1,6.3,Yes
+DSA,Diploma,61.5,10,5.4,Yes
+Machine Learning,Diploma,80.8,19,5.3,Yes
+Machine Learning,12th,71.1,22,9.0,Yes
+Machine Learning,10th,53.1,3,4.6,No
+Web Development,Diploma,43.3,9,5.4,Yes
+Python,12th,92.3,24,4.8,Yes
+Java,Diploma,84.3,8,6.4,Yes
+Python,Diploma,97.0,5,7.0,Yes
+DSA,Degree,83.5,8,7.3,Yes
+Java,12th,71.4,12,4.3,Yes
+Python,10th,45.6,13,6.4,Yes
+Machine Learning,12th,58.9,23,6.0,No
+Machine Learning,Degree,35.7,15,5.9,No
+Machine Learning,10th,41.1,18,7.2,Yes
+DSA,Diploma,56.1,9,8.0,Yes
+Machine Learning,Degree,64.0,22,7.7,Yes
+Machine Learning,12th,67.8,22,7.5,Yes
+Machine Learning,10th,77.4,3,4.1,No
+Python,Degree,57.1,24,5.4,Yes
+Python,10th,38.6,20,7.3,Yes
+Machine Learning,10th,79.6,4,4.4,No
+DSA,12th,91.4,23,4.9,Yes
+Python,Degree,93.1,9,7.8,Yes
+Web Development,Diploma,45.2,3,5.4,Yes
+DSA,Diploma,97.7,9,8.8,Yes
+DSA,10th,66.0,7,7.1,No
+DSA,10th,44.1,25,6.2,Yes
+Python,Degree,80.1,4,4.2,Yes
+Web Development,Degree,36.2,16,4.7,Yes
+Python,Degree,51.8,23,5.6,Yes
+Python,Degree,65.1,13,8.2,Yes
+Python,12th,35.2,23,8.1,Yes
+Machine Learning,Diploma,56.0,10,6.0,Yes
+Python,Diploma,68.7,11,4.4,Yes
+Web Development,12th,46.1,2,8.8,Yes
+Web Development,Degree,91.5,21,7.4,Yes
+DSA,12th,43.8,7,4.1,No
+Java,Degree,59.5,18,7.2,Yes
+DSA,10th,37.3,2,5.7,No
+DSA,10th,48.3,21,7.3,No
+Machine Learning,12th,81.7,8,8.6,No
+Java,Degree,76.2,16,8.5,Yes
+Java,12th,35.9,21,4.2,No
+Python,Degree,73.5,19,4.3,Yes
+Python,Degree,72.5,20,5.1,Yes
+DSA,Diploma,86.1,24,7.4,Yes
+Machine Learning,12th,55.3,7,7.8,No
+Web Development,10th,42.6,5,7.8,Yes
+Web Development,12th,62.6,19,4.2,Yes
+Machine Learning,Degree,84.0,1,8.4,Yes
+Python,12th,93.3,23,7.3,Yes
+DSA,Degree,78.6,7,4.7,No
+DSA,Degree,50.1,6,7.1,No
+Java,Degree,73.6,3,7.1,Yes
+Web Development,Degree,35.3,8,5.0,Yes
+Python,Diploma,89.4,18,6.5,Yes
+Java,Diploma,38.3,4,8.0,Yes
+DSA,Degree,46.1,22,8.6,Yes
+Web Development,Diploma,48.2,9,5.7,Yes
+DSA,10th,41.6,2,8.6,No
+Python,Degree,67.4,3,8.5,Yes
+Machine Learning,Diploma,61.4,24,7.4,Yes
+Python,Diploma,49.4,8,7.7,Yes
+DSA,12th,39.6,19,6.4,Yes
+Java,12th,93.5,15,4.9,Yes
+DSA,12th,74.8,9,5.0,Yes
+Machine Learning,10th,52.7,4,8.3,No
+Java,Diploma,48.9,10,7.0,Yes
+Machine Learning,12th,71.4,18,8.3,Yes
+Machine Learning,Degree,89.3,7,7.0,Yes
+Web Development,10th,81.0,24,8.4,Yes
+DSA,12th,91.2,19,8.7,Yes
+Python,Degree,96.8,2,9.0,Yes
+Machine Learning,10th,61.8,13,6.4,Yes
+Python,Degree,66.2,3,6.8,Yes
+DSA,12th,43.4,10,5.2,Yes
+Python,Degree,77.1,6,7.5,Yes
+Machine Learning,10th,96.5,15,7.9,Yes
+DSA,12th,84.8,12,7.1,Yes
+Python,10th,59.2,23,5.7,Yes
+DSA,Diploma,79.0,20,6.7,Yes
+Python,Diploma,81.4,2,6.6,Yes
+Web Development,10th,42.0,12,6.3,Yes
+Web Development,12th,75.8,23,4.3,Yes
+Java,12th,96.8,8,6.7,Yes
+Machine Learning,12th,82.4,25,5.1,No
+Web Development,Degree,52.5,3,5.9,Yes
+Machine Learning,10th,64.6,18,7.4,Yes
+Web Development,Degree,74.1,22,8.7,Yes
+Python,12th,91.2,15,4.4,Yes
+Java,Diploma,95.4,3,4.5,No
+Java,Degree,44.5,7,6.6,Yes
+Web Development,Degree,96.1,18,8.7,Yes
+DSA,Degree,81.5,1,5.5,No
+Java,Diploma,60.9,11,7.3,Yes
+DSA,Degree,63.9,19,4.7,Yes
+Java,Diploma,49.3,12,8.9,Yes
+Python,12th,57.2,15,8.8,Yes
+Java,Diploma,46.5,6,8.2,Yes
+Java,12th,50.0,2,9.0,Yes
+DSA,Diploma,58.3,7,6.8,Yes
+Web Development,Diploma,44.3,15,6.7,Yes
+Web Development,10th,93.0,13,8.7,Yes
+DSA,Diploma,44.8,24,6.7,Yes
+Web Development,Degree,91.4,25,8.9,Yes
+Java,Degree,56.3,4,7.7,Yes
+Java,10th,54.4,13,7.1,Yes
+Web Development,10th,55.6,20,7.2,Yes
+Java,Diploma,47.3,3,6.7,No
+Python,Degree,47.3,11,7.0,Yes
+Python,Diploma,60.0,23,8.3,Yes
+Web Development,10th,52.9,12,5.5,Yes
+Machine Learning,10th,48.6,15,7.7,No
+DSA,Diploma,45.3,24,8.9,Yes
+DSA,12th,87.6,20,4.4,Yes
+DSA,Diploma,39.2,19,7.8,Yes
+DSA,Diploma,61.1,18,6.3,Yes
+Java,12th,46.7,13,5.4,No
+Web Development,Diploma,66.1,24,6.3,Yes
+Python,12th,51.5,21,8.2,Yes
+Web Development,Degree,46.3,23,7.2,Yes
+Web Development,Degree,97.6,3,7.0,Yes
+DSA,Degree,89.7,21,7.4,Yes
+Python,Diploma,67.3,19,4.1,Yes
+Machine Learning,10th,44.2,15,8.4,No
+Java,10th,52.2,14,7.2,Yes
+Python,Diploma,53.4,21,8.7,Yes
+Java,10th,72.7,6,6.7,Yes
+Web Development,Diploma,78.2,23,5.8,Yes
+Web Development,12th,35.8,17,5.4,Yes
+DSA,Diploma,93.0,6,4.5,No
+Java,12th,85.1,18,7.1,Yes
+Machine Learning,10th,61.3,3,4.6,No
+Python,Degree,56.9,23,5.8,Yes
+Machine Learning,Diploma,45.8,10,4.1,No
+Java,12th,89.0,5,7.4,Yes
+Java,12th,96.8,14,7.5,Yes
+Python,10th,83.8,25,6.2,Yes
+Python,10th,64.6,9,4.2,Yes
+Python,10th,84.3,20,5.0,Yes
+Java,Diploma,36.8,5,8.2,Yes
+Machine Learning,Diploma,57.2,17,7.9,Yes
+Machine Learning,10th,41.2,19,7.8,Yes
+Java,Diploma,45.8,25,6.7,Yes
+Python,12th,93.0,23,6.4,Yes
+Java,Degree,77.4,4,4.9,No
+DSA,Degree,48.5,8,6.0,Yes
+Web Development,10th,64.4,17,4.7,Yes
+Web Development,10th,40.2,16,4.6,Yes
+Machine Learning,Diploma,78.3,15,5.1,No
+DSA,12th,89.0,16,8.7,Yes
+Python,Degree,77.3,13,6.2,Yes
+Python,10th,44.0,13,7.5,Yes
+Java,10th,57.9,7,5.7,Yes
+DSA,10th,49.7,14,7.6,No
+Machine Learning,Diploma,82.6,21,8.7,Yes
+Machine Learning,Degree,97.2,17,5.4,Yes
+Python,10th,50.8,16,5.2,Yes
+Python,10th,81.5,3,6.5,Yes
+Java,Degree,73.1,11,4.8,Yes
+Python,10th,76.6,17,7.8,Yes
+Java,Diploma,76.7,16,6.5,Yes
+Machine Learning,10th,95.0,2,9.0,Yes
+Python,Degree,63.4,13,6.2,Yes
+Java,Diploma,90.7,6,6.5,Yes
+DSA,Degree,83.1,19,7.4,Yes
+Machine Learning,Degree,65.0,6,6.5,Yes
+DSA,Degree,73.9,12,7.8,Yes
+Python,10th,72.2,5,8.2,Yes
+Machine Learning,10th,83.2,21,5.7,No
+Web Development,Diploma,61.0,2,7.3,Yes
+Web Development,10th,92.4,3,8.3,Yes
+Java,10th,68.9,2,6.3,Yes
+Machine Learning,Degree,51.8,23,6.3,Yes
+Web Development,Degree,70.9,11,6.9,Yes
+Python,12th,56.2,17,8.1,Yes
+Java,Diploma,57.9,14,5.0,Yes
+Python,12th,53.1,2,5.5,Yes
+Java,10th,80.2,19,4.5,No
+Python,Degree,61.9,12,8.0,Yes
+Web Development,Diploma,62.3,18,5.6,Yes
+Web Development,Degree,77.3,18,4.9,Yes
+Machine Learning,12th,71.3,7,7.3,Yes
+DSA,Diploma,94.0,18,8.0,Yes
+DSA,10th,67.9,12,6.3,Yes
+Web Development,Degree,60.8,3,7.2,Yes
+Web Development,Diploma,75.7,9,7.4,Yes
+Java,10th,44.4,1,5.2,No
+DSA,Degree,70.3,14,6.1,Yes
+Java,12th,52.2,1,5.3,Yes
+Machine Learning,12th,75.6,2,8.8,No
+Python,10th,89.2,3,5.6,Yes
+Python,Degree,91.5,22,7.3,Yes
+Java,12th,42.1,24,6.5,Yes
+Machine Learning,Diploma,66.3,3,5.2,No
+Web Development,Diploma,87.4,24,5.9,Yes
+Java,Degree,48.7,4,4.9,No
+DSA,Degree,51.0,19,4.3,Yes
+Python,Diploma,69.4,16,7.4,Yes
+Java,Diploma,64.9,12,8.1,Yes
+Machine Learning,10th,88.0,22,8.0,Yes
+Java,Diploma,69.8,10,7.2,Yes
+Python,12th,89.0,13,4.0,Yes
+Web Development,Diploma,40.7,25,5.2,Yes
+Java,Degree,74.8,25,7.2,Yes
+Web Development,10th,86.9,16,6.4,Yes
+Web Development,Degree,90.2,4,8.1,Yes
+Machine Learning,10th,57.2,20,7.6,Yes
+Web Development,Degree,78.8,25,4.3,Yes
+DSA,12th,35.2,7,7.1,No
+Python,10th,44.9,17,7.6,Yes
+Java,Degree,84.9,11,6.3,Yes
+Java,Diploma,45.9,19,8.1,Yes
+Java,10th,61.1,6,6.0,Yes
+Machine Learning,12th,36.3,1,8.6,No
+Java,10th,96.4,7,5.3,Yes
+Python,Degree,73.9,20,5.3,Yes
+Web Development,12th,94.7,4,4.1,Yes
+DSA,Degree,42.5,23,5.0,Yes
+Web Development,Diploma,82.0,13,4.7,Yes
+Machine Learning,12th,97.7,10,7.6,Yes
+Java,Degree,84.9,1,5.5,No
+Machine Learning,Degree,92.2,12,6.9,Yes
+Python,10th,64.5,11,8.9,Yes
+Java,Degree,79.6,24,7.0,Yes
+Machine Learning,10th,38.3,8,6.4,No
+Machine Learning,10th,35.3,17,7.1,No
+DSA,Diploma,43.3,18,4.2,No
+Java,Degree,93.6,15,4.7,Yes
+Machine Learning,Degree,43.9,4,5.6,No
+DSA,Diploma,82.1,14,5.4,Yes
+Machine Learning,Diploma,67.6,14,8.5,Yes
+DSA,12th,70.0,22,7.2,Yes
+Java,12th,38.4,6,4.2,No
+DSA,Degree,42.3,16,4.2,No
+Machine Learning,Degree,63.8,4,8.2,Yes
+Python,Diploma,40.9,10,4.9,Yes
+Machine Learning,Diploma,70.5,22,6.9,Yes
+Python,12th,61.2,3,5.2,Yes
+Python,Diploma,36.6,22,8.9,Yes
+Web Development,10th,87.7,5,4.1,Yes
+DSA,Degree,74.6,9,7.0,Yes
+Python,Degree,55.5,24,9.0,Yes
+Machine Learning,12th,48.3,2,8.0,No
+Python,10th,69.5,20,5.9,Yes
+Java,12th,95.8,13,4.4,Yes
+Java,Degree,84.1,10,7.2,Yes
+Java,10th,53.8,14,7.7,Yes
+Machine Learning,12th,57.6,4,8.2,No
+DSA,Degree,90.8,16,5.3,Yes
+Python,Degree,86.1,20,4.9,Yes
+Python,10th,67.3,15,7.4,Yes
+Java,Degree,68.2,21,6.6,Yes
+DSA,10th,92.2,16,5.5,Yes
+Web Development,12th,68.0,10,6.8,Yes
+Python,10th,67.2,14,4.5,Yes
+Machine Learning,Diploma,57.4,19,4.4,No
+Python,Degree,46.3,6,8.2,Yes
+DSA,Diploma,54.8,24,6.3,Yes
+Machine Learning,Diploma,56.5,6,5.1,No
+Machine Learning,Diploma,89.9,4,6.2,No
+DSA,10th,35.8,21,6.4,Yes
+Machine Learning,Degree,54.1,20,5.8,Yes
+DSA,Diploma,40.5,5,4.1,No
+Python,12th,89.1,7,6.4,Yes
+Java,Degree,88.1,18,5.0,Yes
+DSA,12th,64.9,1,4.6,Yes
+DSA,Degree,64.7,15,6.9,Yes
+Machine Learning,Degree,38.2,1,4.5,No
+DSA,Degree,88.5,24,6.9,Yes
+Web Development,10th,65.7,16,6.6,Yes
+DSA,12th,80.0,17,4.1,Yes
+Machine Learning,10th,51.9,21,6.1,No
+DSA,Diploma,63.2,14,4.1,Yes
+Java,Degree,56.7,8,6.5,Yes
+Web Development,Degree,43.3,10,7.6,Yes
+DSA,Diploma,85.1,6,7.1,Yes
+Python,Degree,43.1,7,4.8,Yes
+DSA,Degree,54.1,7,6.8,Yes
+Web Development,Diploma,57.5,6,4.9,Yes
+Machine Learning,10th,85.8,11,6.2,Yes
+Python,12th,65.6,11,7.9,Yes
+Machine Learning,Diploma,91.5,23,8.4,Yes
+Python,10th,93.4,15,8.0,Yes
+Python,10th,84.2,20,7.9,Yes
+Machine Learning,10th,67.0,6,7.1,Yes
+Web Development,12th,80.9,23,6.2,Yes
+Python,12th,75.8,11,8.1,Yes
+Java,Degree,96.1,25,7.8,Yes
+DSA,Diploma,53.1,6,4.4,No
+DSA,Diploma,74.7,8,4.8,Yes
+DSA,12th,43.7,14,6.1,Yes
+DSA,Diploma,94.5,15,4.7,Yes
+Machine Learning,10th,40.3,11,6.0,Yes
+DSA,10th,59.8,2,7.3,Yes
+Machine Learning,10th,96.6,23,8.0,Yes
+Web Development,Degree,60.3,22,7.5,Yes
+Web Development,Diploma,35.5,9,8.5,Yes
+Java,Degree,63.1,7,8.4,Yes
+Machine Learning,Degree,78.9,21,6.0,Yes
+Web Development,10th,37.3,11,5.9,Yes
+Java,Diploma,48.5,17,6.8,Yes
+Java,10th,36.8,18,7.0,No
+Web Development,Degree,97.2,4,7.7,Yes
+Web Development,Diploma,42.8,25,7.3,Yes
+Web Development,10th,63.5,8,8.0,Yes
+Machine Learning,12th,57.1,10,7.3,Yes
+Machine Learning,12th,80.0,17,7.7,Yes
+Machine Learning,12th,86.8,12,6.3,Yes
+DSA,Degree,40.2,2,6.1,No
+Java,Degree,39.9,22,6.6,Yes
+Machine Learning,Degree,89.9,19,6.5,Yes
+DSA,Degree,81.1,14,8.1,Yes
+Java,Degree,79.8,5,8.8,Yes
+Machine Learning,10th,78.8,15,6.4,Yes
+Machine Learning,Diploma,93.1,4,7.0,No
+Python,Diploma,71.0,2,6.6,Yes
+Web Development,Diploma,54.1,16,4.1,Yes
+Machine Learning,Degree,38.1,10,8.4,Yes
+DSA,10th,42.7,12,4.3,No
+DSA,Diploma,70.6,11,7.9,Yes
+Machine Learning,12th,83.0,17,7.2,Yes
+DSA,12th,89.6,11,4.4,Yes
+Machine Learning,Degree,59.4,13,5.7,No
+DSA,Diploma,75.7,6,7.5,Yes
+Web Development,10th,75.6,3,5.0,Yes
+Machine Learning,10th,95.3,17,4.9,No
+Python,10th,76.5,18,4.9,Yes
+Java,12th,87.3,19,6.2,Yes
+Machine Learning,Diploma,60.3,2,6.5,Yes
+Web Development,Degree,46.4,1,8.3,Yes
+Web Development,10th,42.2,4,6.7,Yes
+Java,Diploma,83.4,5,5.5,No
+Java,10th,73.7,11,4.9,Yes
+Web Development,Degree,41.2,5,6.1,Yes
+DSA,10th,38.3,8,7.8,Yes
+DSA,Degree,94.8,9,4.3,Yes
+DSA,10th,65.5,14,7.2,Yes
+Python,Diploma,69.9,19,7.4,Yes
+Machine Learning,12th,54.2,14,6.2,Yes
+Machine Learning,12th,84.3,5,5.9,No
+Java,Degree,95.6,18,6.3,Yes
+DSA,Diploma,76.1,6,4.0,Yes
+DSA,Diploma,72.7,22,5.9,Yes
+Java,Diploma,37.9,24,6.7,Yes
+Python,Degree,79.0,5,7.6,Yes
+DSA,12th,73.5,11,8.4,Yes
+Web Development,Degree,52.2,22,8.9,Yes
+DSA,Diploma,36.0,23,4.7,Yes
+Machine Learning,Degree,35.3,1,7.4,No
+DSA,Degree,68.9,21,7.3,Yes
+DSA,10th,57.2,13,8.1,Yes
+Java,10th,42.9,12,8.7,No
+Java,10th,82.8,22,8.6,Yes
+Python,Diploma,85.9,8,5.2,Yes
+Web Development,10th,52.7,23,7.5,Yes
+Java,Degree,42.0,9,6.8,Yes
+Machine Learning,12th,76.6,19,7.4,Yes
+Java,10th,72.1,24,4.3,No
+Machine Learning,12th,90.5,24,7.9,Yes
+Python,Diploma,77.9,15,4.0,Yes
+Python,Diploma,62.3,14,5.4,Yes
+DSA,Degree,57.8,25,4.2,Yes
+Python,Diploma,92.9,18,6.2,Yes
+Java,Diploma,40.2,19,8.0,Yes
+Java,Degree,95.3,8,5.0,Yes
+Python,10th,36.8,14,8.0,Yes
+Web Development,Diploma,50.6,16,5.2,Yes
+Python,Diploma,67.7,8,8.7,Yes
+Machine Learning,Degree,83.1,21,6.2,Yes
+Python,10th,58.8,23,4.3,Yes
+DSA,10th,54.0,21,6.2,No
+Python,10th,53.6,13,6.0,Yes
+DSA,12th,89.5,22,7.1,Yes
+DSA,Degree,90.4,20,4.5,Yes
+Python,Degree,67.6,19,5.0,Yes
+Machine Learning,10th,72.4,7,8.5,No
+Machine Learning,Diploma,57.4,16,7.6,No
+Java,12th,85.2,2,4.6,Yes
+Machine Learning,Diploma,54.6,18,7.9,No
+Web Development,Diploma,53.3,1,6.6,Yes
+Java,10th,50.0,18,8.3,Yes
+Java,12th,75.4,7,7.9,Yes
+DSA,Degree,72.8,11,8.3,Yes
+Web Development,Diploma,61.4,6,4.5,Yes
+Python,Degree,48.8,1,7.2,Yes
+DSA,12th,50.1,24,7.8,Yes
+DSA,12th,60.2,1,5.8,No
+Python,10th,44.0,15,5.0,Yes
+Web Development,10th,96.4,7,5.0,Yes
+Web Development,12th,56.4,18,5.2,Yes
+Java,Diploma,92.4,1,8.2,Yes
+Python,Diploma,94.0,10,6.3,Yes
+Web Development,12th,94.3,20,8.4,Yes
+Python,10th,44.1,5,8.0,Yes
+DSA,Diploma,55.0,14,8.9,Yes
+Python,12th,88.8,10,7.9,Yes
+Python,Diploma,90.0,17,8.8,Yes
+Java,10th,84.4,22,7.1,Yes
+DSA,Diploma,66.4,15,4.9,Yes
+Machine Learning,Degree,80.1,16,6.4,Yes
+Machine Learning,10th,48.1,7,6.3,No
+Java,Diploma,61.8,13,6.9,Yes
+Web Development,Diploma,69.7,5,7.8,Yes
+Machine Learning,Diploma,49.5,2,6.3,No
+DSA,Degree,64.5,14,5.8,Yes
+Web Development,Degree,36.6,15,5.2,Yes
+Web Development,10th,53.6,17,6.6,Yes
+Web Development,12th,41.2,3,5.8,Yes
+Web Development,12th,77.5,9,5.5,Yes
+Web Development,12th,79.5,5,9.0,Yes
+Machine Learning,Diploma,35.5,10,5.4,No
+DSA,Degree,86.8,25,7.3,Yes
+Machine Learning,12th,89.5,8,5.1,No
+DSA,12th,67.5,18,7.8,Yes
+DSA,Diploma,84.9,11,8.2,Yes
+DSA,12th,62.6,18,4.2,Yes
+Java,Diploma,94.4,1,6.5,Yes
+Web Development,Diploma,49.2,14,7.4,Yes
+Machine Learning,Diploma,55.5,1,6.8,No
+Java,12th,96.6,11,6.8,Yes
+Machine Learning,Degree,96.8,7,8.7,Yes
+DSA,12th,64.9,11,6.8,Yes
+Web Development,10th,45.8,22,6.8,Yes
+Machine Learning,Degree,36.7,7,4.3,No
+Web Development,12th,49.7,22,6.6,Yes
+Web Development,10th,45.8,14,6.0,Yes
+Java,Degree,65.1,3,5.9,Yes
+Java,12th,89.8,10,6.2,Yes
+DSA,12th,73.0,10,6.9,Yes
+DSA,Diploma,47.7,5,6.2,Yes
+Machine Learning,12th,68.1,19,8.4,Yes
+Machine Learning,10th,81.4,10,7.2,Yes
+Web Development,Diploma,59.6,6,6.1,Yes
+Machine Learning,Degree,63.8,22,4.9,Yes
+DSA,10th,50.1,6,5.4,No
+Web Development,10th,79.0,24,8.5,Yes
+DSA,10th,97.7,3,7.8,Yes
+Web Development,Degree,63.4,9,5.0,Yes
+Python,10th,75.2,22,7.7,Yes
+DSA,12th,60.0,1,5.3,Yes
+Java,Diploma,77.2,15,6.4,Yes
+Machine Learning,12th,80.0,15,4.7,Yes
+Java,12th,87.8,20,4.5,Yes
+Machine Learning,Degree,45.6,22,7.8,Yes
+Java,Degree,57.6,7,7.6,Yes
+Machine Learning,12th,62.8,2,8.2,Yes
+Python,Degree,78.5,15,4.3,Yes
+DSA,12th,93.5,12,8.5,Yes
+Python,Degree,36.8,1,5.7,No
+Python,12th,95.4,4,8.0,Yes
+Java,12th,37.8,17,4.5,No
+Machine Learning,12th,74.4,18,6.0,Yes
+Java,12th,41.7,11,4.9,No
+Web Development,10th,59.5,15,5.1,Yes
+Web Development,Diploma,37.8,7,6.1,Yes
+DSA,10th,79.9,19,4.9,Yes
+Machine Learning,Diploma,96.8,23,5.9,Yes
+Java,Diploma,46.0,25,8.4,Yes
+DSA,10th,56.1,20,8.6,Yes
+Machine Learning,12th,66.7,23,8.9,Yes
+Machine Learning,10th,54.5,24,6.1,No
+Python,10th,43.7,16,5.5,Yes
+Java,10th,50.0,24,7.0,Yes
+Web Development,12th,52.5,21,7.9,Yes
+DSA,Diploma,82.3,8,8.2,Yes
+Java,12th,69.0,22,8.9,Yes
+Java,Degree,67.9,6,6.2,Yes
+DSA,10th,95.1,2,7.2,No
+Java,12th,40.8,19,6.7,Yes
+Java,12th,67.0,14,7.6,Yes
+Java,12th,61.7,20,5.2,Yes
+DSA,12th,52.1,16,4.4,Yes
+DSA,Degree,45.6,15,6.1,Yes
+DSA,12th,86.6,16,4.1,Yes
+Python,Diploma,72.5,5,6.8,Yes
+DSA,Degree,54.3,10,5.9,Yes
+Python,Diploma,43.6,16,5.0,Yes
+Python,10th,89.3,24,7.6,Yes
+DSA,Degree,96.1,12,5.9,Yes
+Machine Learning,10th,60.8,2,9.0,No
+Machine Learning,12th,47.2,14,8.8,Yes
+Web Development,Degree,75.0,12,7.5,Yes
+DSA,12th,50.3,2,8.6,No
+Python,12th,51.5,15,8.7,Yes
+Java,12th,35.8,25,4.5,Yes
+DSA,Degree,79.5,3,6.6,Yes
+DSA,12th,87.3,9,7.5,Yes
+Machine Learning,Degree,71.9,24,6.1,Yes
+Python,10th,75.1,25,8.0,Yes
+Web Development,12th,93.6,13,7.5,Yes
+Java,Degree,35.1,3,7.9,No
+DSA,Diploma,81.2,6,4.9,No
+Java,12th,65.6,17,8.7,Yes
+Java,12th,47.7,24,4.9,Yes
+Web Development,Degree,62.8,20,4.5,Yes
+Python,Diploma,40.4,4,5.4,Yes
+Machine Learning,12th,65.1,22,7.8,Yes
+Web Development,10th,76.9,2,4.5,Yes
+Python,Degree,73.0,25,5.3,Yes
+Web Development,Degree,56.2,22,8.5,Yes
+Java,Diploma,76.9,13,7.1,Yes
+Web Development,10th,35.2,23,6.0,Yes
+Java,10th,72.9,17,5.4,Yes
+Java,Diploma,63.5,22,7.3,Yes
+DSA,12th,35.2,21,8.8,Yes
+Python,Diploma,90.0,24,5.6,Yes
+Machine Learning,Degree,60.2,20,8.0,Yes
+DSA,10th,81.3,10,7.0,Yes
+Machine Learning,10th,43.1,3,5.5,No
+Machine Learning,Degree,45.6,15,8.8,Yes
+Machine Learning,12th,50.3,6,7.8,No
+Python,10th,62.4,23,4.1,Yes
+Web Development,Degree,83.3,8,7.6,Yes
+Python,12th,93.1,21,7.6,Yes
+Web Development,12th,93.7,25,8.6,Yes
+Web Development,Degree,92.3,24,7.7,Yes
+Machine Learning,Degree,85.9,8,5.3,No
+Python,10th,56.4,19,8.7,Yes
+Python,Diploma,43.0,11,8.8,Yes
+Python,Diploma,38.9,18,4.9,No
+DSA,Diploma,83.6,22,8.7,Yes
+Machine Learning,12th,41.7,1,6.7,No
+Java,Diploma,87.7,16,7.4,Yes
+Web Development,12th,82.1,23,4.2,Yes
+Machine Learning,10th,52.2,23,6.9,Yes
+Java,Degree,53.4,13,4.3,Yes
+Java,12th,88.4,8,7.5,Yes
+Java,Degree,80.8,10,8.9,Yes
+Java,10th,69.5,11,6.1,Yes
+Web Development,Degree,59.6,17,7.6,Yes
+Java,Degree,41.1,11,7.8,Yes
+Python,Diploma,63.8,6,6.9,Yes
+DSA,Diploma,91.5,7,5.1,Yes
+Python,Diploma,80.7,19,4.5,Yes
+Java,Degree,94.9,14,7.4,Yes
+Python,10th,57.4,16,4.9,Yes
+Machine Learning,Diploma,72.4,5,7.1,No
+Python,10th,50.2,16,5.5,Yes
+Java,Degree,83.9,22,7.3,Yes
+DSA,Diploma,74.8,15,5.8,Yes
+Python,10th,65.8,22,8.5,Yes
+Machine Learning,Degree,52.2,24,4.5,Yes
+DSA,Degree,98.0,23,6.2,Yes
+Python,Diploma,39.0,18,4.9,Yes
+Python,Degree,70.0,18,7.9,Yes
+Python,10th,82.5,7,8.8,Yes
+Java,12th,35.3,15,8.0,Yes
+Java,12th,76.1,3,6.8,Yes
+Python,10th,96.7,17,5.5,Yes
+Java,Degree,96.6,22,4.0,Yes
+Machine Learning,Diploma,76.5,15,4.7,No
+Web Development,Diploma,73.2,17,5.0,Yes
+Python,12th,37.3,5,5.5,Yes
+Java,12th,72.3,9,4.6,Yes
+Python,Diploma,51.4,21,8.5,Yes
+Python,Diploma,77.6,23,4.7,Yes
+Web Development,12th,80.0,19,7.3,Yes
+Machine Learning,12th,61.4,5,5.6,No
+DSA,10th,95.7,8,4.4,No
+Python,Degree,39.2,21,4.4,Yes
+Web Development,12th,89.7,8,5.4,Yes
+Java,Degree,95.0,4,4.9,Yes
+Web Development,Degree,41.0,12,7.5,Yes
+Machine Learning,Diploma,73.3,2,4.9,No
+DSA,12th,56.7,24,7.4,Yes
+Machine Learning,Degree,65.0,5,5.3,Yes
+Java,12th,44.0,19,7.7,Yes
+Web Development,12th,77.7,14,7.5,Yes
+Web Development,Degree,66.6,9,8.8,Yes
+Java,Diploma,75.0,3,8.7,Yes
+Web Development,10th,75.0,3,7.6,Yes
+Java,10th,40.3,10,6.8,No
+Python,Degree,77.7,24,4.7,Yes
+Machine Learning,10th,60.5,20,5.0,Yes
+Python,Degree,79.3,24,5.7,Yes
+Machine Learning,10th,73.3,6,7.4,Yes
+Machine Learning,12th,46.0,12,8.2,Yes
+Python,Degree,66.2,6,5.9,Yes
+Java,10th,53.3,16,5.5,No
+Machine Learning,Degree,48.7,10,8.6,Yes
+Machine Learning,10th,93.9,20,8.2,Yes
+Python,Degree,55.7,12,4.5,Yes
+Java,Degree,57.3,4,6.2,Yes
+Machine Learning,12th,60.9,16,4.0,Yes
+Web Development,12th,64.7,12,5.5,Yes
+Java,Diploma,41.8,15,7.3,Yes
+Java,Diploma,82.1,1,5.8,Yes
+Java,10th,46.9,2,4.7,No
+Web Development,10th,45.1,7,8.7,Yes
+Web Development,10th,61.5,18,6.5,Yes
+Java,Diploma,82.3,25,8.4,Yes
+DSA,12th,41.9,4,8.0,No
+Web Development,10th,83.3,8,4.3,Yes
+DSA,10th,62.4,10,5.4,No
+DSA,12th,73.9,24,6.6,Yes
+Python,Diploma,97.6,8,7.3,Yes
+DSA,10th,79.2,17,7.1,Yes
+Machine Learning,12th,49.5,5,6.0,No
+Java,12th,61.9,20,5.0,Yes
+DSA,Degree,68.1,23,7.2,Yes
+Web Development,Degree,65.2,17,6.1,Yes
+Python,Diploma,57.9,12,7.6,Yes
+Python,12th,37.6,2,7.3,No
+Web Development,Degree,52.7,20,4.5,Yes
+DSA,Diploma,56.1,4,4.5,No
+Machine Learning,12th,55.9,24,8.1,Yes
+Machine Learning,Diploma,50.0,9,5.1,No
+Python,12th,74.7,20,4.6,Yes
+Java,12th,79.4,4,4.4,Yes
+Web Development,Diploma,80.7,25,5.0,Yes
+Python,12th,47.1,18,7.6,Yes
+Machine Learning,Diploma,91.4,15,7.1,Yes
+DSA,10th,65.4,17,8.7,Yes
+Python,12th,72.7,23,8.8,Yes
+Machine Learning,10th,85.0,23,5.0,Yes
+DSA,10th,45.4,25,6.5,Yes
+DSA,Degree,73.3,7,4.9,No
+Java,10th,90.4,17,6.3,Yes
+Machine Learning,Diploma,54.1,8,5.5,No
+Python,12th,49.1,18,5.2,Yes
+Java,Diploma,93.4,9,8.4,Yes
+Java,12th,68.7,1,7.2,Yes
+Web Development,Diploma,40.2,23,8.4,Yes
+Java,Degree,91.6,10,5.6,Yes
+Python,Diploma,48.8,9,4.9,Yes
+Machine Learning,10th,80.5,23,5.9,Yes
+Machine Learning,12th,86.5,8,5.6,No
+DSA,12th,63.1,24,7.6,Yes
+DSA,10th,66.2,15,4.9,Yes
+Java,Degree,94.4,6,7.2,Yes
+Java,12th,86.5,22,7.0,Yes
+Python,Degree,50.5,21,8.9,Yes
+Machine Learning,12th,80.8,1,7.0,No
+Python,10th,87.1,25,8.2,Yes
+Java,12th,83.5,9,4.7,Yes
+Python,10th,95.3,4,6.7,Yes
+Python,12th,43.8,25,6.8,Yes
+Java,Diploma,55.9,5,5.2,Yes
+Web Development,10th,36.3,2,4.5,No
+Machine Learning,Degree,43.9,8,4.1,No
+Java,Diploma,76.3,8,8.6,Yes
+Python,Degree,45.7,4,5.1,Yes
+Web Development,Diploma,39.8,11,4.6,Yes
+Python,10th,73.1,6,6.1,Yes
+Java,Degree,44.5,22,7.4,Yes
+Web Development,Diploma,90.2,9,8.6,Yes
+Web Development,10th,84.7,5,7.9,Yes
+Java,Degree,63.1,16,8.1,Yes
+DSA,Diploma,44.1,11,9.0,Yes
+DSA,Diploma,55.1,14,6.4,Yes
+Machine Learning,Diploma,43.7,21,8.6,No
+Machine Learning,Degree,68.9,16,6.7,Yes
+DSA,10th,71.6,14,6.6,Yes
+Java,10th,49.8,1,5.0,No
+Web Development,Degree,95.3,4,4.3,Yes
+Java,Diploma,64.0,18,8.9,Yes
+Java,12th,87.2,2,7.7,Yes
+Java,Degree,81.2,23,8.8,Yes
+Python,10th,65.0,20,8.4,Yes
+Web Development,12th,40.0,3,4.1,Yes
+DSA,12th,83.2,16,7.7,Yes
+Web Development,Degree,60.9,11,6.2,Yes
+Python,Diploma,42.0,2,8.4,Yes
+Java,12th,35.7,14,7.4,Yes
+Machine Learning,Diploma,92.9,17,5.5,No
+Java,Diploma,96.3,17,5.9,Yes
+Java,Degree,74.0,8,6.0,Yes
+Machine Learning,10th,86.4,15,6.4,Yes
+DSA,Degree,45.4,12,7.2,Yes
+Python,10th,39.9,20,7.9,Yes
+Java,Diploma,45.3,4,4.3,No
+Web Development,12th,69.8,21,8.6,Yes
+Python,10th,70.5,16,4.2,Yes
+Web Development,10th,96.8,25,5.4,Yes
+Java,Diploma,82.4,24,5.8,Yes
+Python,Diploma,60.7,24,6.5,Yes
+Java,10th,72.0,13,6.4,Yes
+Python,Diploma,45.2,22,6.3,Yes
+Python,12th,90.7,22,7.3,Yes
+Java,Diploma,63.2,5,5.7,No
+DSA,10th,91.1,25,7.4,Yes
+Machine Learning,10th,95.4,19,7.1,Yes
+Python,12th,83.3,10,6.7,Yes
+Python,Degree,40.9,11,4.8,Yes
+Python,Diploma,71.3,12,4.4,Yes
+DSA,Diploma,97.1,9,7.8,Yes
+Java,10th,96.2,16,4.2,Yes
+DSA,Degree,89.0,22,4.6,Yes
+Machine Learning,Diploma,58.5,22,6.1,No
+Python,10th,81.7,8,7.5,Yes
+Java,10th,53.3,6,6.9,Yes
+Java,Degree,90.1,22,4.5,Yes
+Machine Learning,Degree,41.9,6,7.7,Yes
+DSA,Degree,47.6,11,4.3,No
+Machine Learning,Degree,48.4,24,6.4,Yes
+Python,12th,94.8,5,7.2,Yes
+Python,Degree,38.9,12,7.9,Yes
+Java,10th,48.3,1,8.8,No
+Web Development,Diploma,75.0,3,4.7,Yes
+Python,Diploma,90.0,15,8.4,Yes
+Web Development,12th,87.3,3,8.5,Yes
+Web Development,12th,47.5,14,6.4,Yes
+Java,Degree,57.3,23,6.9,Yes
+Machine Learning,12th,39.9,22,6.9,No
+Web Development,10th,44.5,15,8.7,Yes
+Web Development,10th,84.9,22,6.0,Yes
+Python,Degree,94.4,5,7.2,Yes
+Machine Learning,10th,37.3,24,8.9,No
+Machine Learning,12th,72.9,7,5.7,No
+Machine Learning,10th,58.3,12,4.1,No
+Machine Learning,10th,79.1,21,9.0,Yes
+Web Development,Diploma,87.2,14,6.6,Yes
+Python,12th,63.9,12,4.9,Yes
+Machine Learning,Degree,59.0,22,7.4,Yes
+Web Development,10th,97.7,4,4.4,Yes
+DSA,10th,66.3,25,7.1,Yes
+DSA,10th,77.1,14,5.1,Yes
+Machine Learning,Degree,42.2,16,8.8,Yes
+DSA,Degree,92.2,21,7.5,Yes
+Python,Diploma,84.3,17,5.4,Yes
+Web Development,Diploma,87.8,14,7.4,Yes
+DSA,10th,36.0,5,8.0,No
+Machine Learning,Diploma,56.1,19,9.0,No
+DSA,12th,73.8,13,8.1,Yes
+Machine Learning,Degree,43.1,21,6.0,Yes
+DSA,Diploma,67.6,14,5.2,Yes
+Java,10th,74.8,13,8.2,Yes
+Web Development,12th,94.8,7,4.5,Yes
+Python,12th,36.8,23,6.7,Yes
+Machine Learning,Degree,36.6,24,4.7,No
+Web Development,12th,50.1,8,5.5,Yes
+Java,Degree,83.5,22,4.3,Yes
+Java,10th,75.2,19,8.3,Yes
+Machine Learning,10th,41.7,10,5.3,No
+Python,Degree,88.2,7,6.0,Yes
+Python,Degree,39.6,21,4.4,Yes
+DSA,Diploma,74.9,15,8.0,Yes
+Python,12th,76.6,21,7.0,Yes
+Web Development,Diploma,65.5,20,7.0,Yes
+Machine Learning,Diploma,93.4,7,7.0,Yes
+Machine Learning,12th,48.6,12,4.6,No
+Web Development,12th,48.8,24,7.5,Yes
+Web Development,Degree,47.6,3,5.7,Yes
+Web Development,Degree,81.9,16,6.2,Yes
+Java,Diploma,45.9,22,8.2,Yes
+DSA,10th,71.8,25,6.9,Yes
+Java,Degree,62.3,15,6.1,Yes
+Web Development,10th,73.3,14,5.0,Yes
+Python,Degree,45.5,2,8.8,Yes
+DSA,Diploma,73.0,21,8.8,Yes
+DSA,10th,42.2,11,6.1,No
+Java,10th,48.6,12,5.9,No
+Python,10th,55.1,1,7.6,Yes
+Machine Learning,Diploma,91.6,18,4.3,No
+Java,12th,41.5,9,7.6,Yes
+Python,Degree,78.0,14,5.6,Yes
+Java,10th,85.6,16,4.2,No
+Python,10th,63.5,20,5.6,Yes
+Machine Learning,10th,53.0,21,7.9,Yes
+Python,Degree,52.9,13,4.2,Yes
+Machine Learning,10th,56.3,1,4.3,No
+DSA,Diploma,52.3,25,5.7,No
+Web Development,Degree,73.6,13,5.5,Yes
+DSA,10th,88.1,20,4.5,No
+Python,12th,41.6,11,8.3,Yes
+Java,12th,40.5,24,8.5,Yes
+Machine Learning,10th,93.8,2,5.3,No
+Python,10th,94.7,3,5.3,Yes
+DSA,Diploma,79.0,5,6.9,Yes
+Web Development,12th,82.4,14,7.2,Yes
+Machine Learning,12th,71.4,22,6.5,Yes
+DSA,12th,40.8,25,5.5,No
+Machine Learning,12th,76.5,24,8.3,Yes
+Python,Degree,38.8,1,7.4,No
+DSA,12th,65.7,11,5.0,Yes
+Machine Learning,Diploma,82.9,10,7.5,Yes
+Machine Learning,10th,92.6,8,8.6,No
+DSA,12th,84.1,7,4.3,No
+Web Development,10th,44.3,4,7.7,Yes
+DSA,12th,51.8,16,7.3,Yes
+Web Development,10th,93.4,3,5.8,Yes
+DSA,Degree,67.0,2,6.2,Yes
+Python,Degree,81.1,14,5.0,Yes
+Java,Diploma,68.4,16,6.6,Yes
+Python,12th,95.4,8,4.6,Yes
+Machine Learning,Diploma,50.0,18,4.5,No
+Machine Learning,Degree,59.7,4,5.1,No
+Web Development,Degree,48.0,7,5.7,Yes
+Machine Learning,Diploma,81.2,4,4.9,No
+Machine Learning,Degree,81.6,23,5.2,Yes
+Python,12th,46.8,15,4.7,Yes
+DSA,Degree,56.0,6,8.9,Yes
+Java,10th,72.4,16,6.9,Yes
+Java,Degree,41.9,1,6.8,Yes
+Java,12th,82.6,25,4.5,Yes
+Web Development,Degree,65.9,12,8.9,Yes
+DSA,Diploma,58.0,1,8.1,Yes
+Web Development,Degree,42.1,22,6.6,Yes
+Java,Degree,88.9,22,9.0,Yes
+Python,12th,71.4,23,8.9,Yes
+Python,12th,93.0,13,7.2,Yes
+Machine Learning,Degree,97.2,17,4.9,Yes
+Web Development,Diploma,59.6,14,8.7,Yes
+Java,10th,71.5,23,5.7,Yes
+DSA,Degree,70.7,12,5.4,Yes
+DSA,12th,64.4,5,6.6,Yes
+Machine Learning,12th,54.1,10,4.3,No
+DSA,10th,48.7,19,4.6,No
+Python,Degree,57.2,1,4.2,No
+Web Development,12th,95.1,23,5.4,Yes
+Java,Degree,71.9,3,5.5,No
+Web Development,12th,86.1,21,5.9,Yes
+Python,Diploma,93.0,20,5.6,Yes
+Web Development,12th,78.0,7,5.3,Yes
+Java,Diploma,54.2,10,6.8,Yes
+Machine Learning,12th,58.7,14,4.5,No
+Web Development,Diploma,64.5,14,6.3,Yes
+DSA,10th,92.5,1,8.8,No
+Java,Diploma,84.6,19,6.6,Yes
+Machine Learning,Diploma,38.4,13,4.6,No
+DSA,Degree,87.9,3,4.3,Yes
+Python,Diploma,72.4,10,6.8,Yes
+Python,10th,81.6,22,6.6,Yes
+Java,12th,70.4,16,4.7,Yes
+Java,Diploma,74.6,24,8.9,Yes
+DSA,12th,42.2,1,4.8,No
+Machine Learning,10th,50.6,4,6.4,No
+DSA,Degree,38.5,4,5.5,No
+Java,12th,88.0,18,5.3,Yes
+DSA,10th,62.2,21,4.1,No
+Java,12th,67.2,23,6.7,Yes
+Web Development,Diploma,77.1,19,6.5,Yes
+DSA,Degree,79.0,4,6.3,Yes
+Java,10th,52.9,4,6.8,No
+Web Development,10th,75.6,22,7.1,Yes
+Web Development,12th,64.5,24,6.3,Yes
+Java,Diploma,66.5,17,5.1,Yes
+Machine Learning,Degree,67.3,6,7.3,Yes
+Machine Learning,Diploma,63.9,5,5.4,No
+Web Development,Degree,39.3,21,6.4,Yes
+Machine Learning,12th,71.3,17,7.9,Yes
+Java,Diploma,72.1,19,5.7,Yes
+DSA,10th,37.8,24,4.8,No
+Python,Degree,93.9,16,5.6,Yes
+Java,10th,91.7,6,7.6,Yes
+DSA,10th,38.9,9,4.6,No
+Python,Degree,83.1,20,7.2,Yes
+Java,Diploma,41.8,15,5.9,Yes
+Machine Learning,12th,47.3,16,6.2,No
+Java,12th,62.3,17,8.0,Yes
+Machine Learning,10th,74.6,22,4.5,No
+Java,10th,57.7,14,6.8,Yes
+Web Development,12th,78.0,24,7.2,Yes
+Java,Degree,66.6,12,7.1,Yes
+Java,10th,62.6,21,5.9,No
+Python,12th,84.3,10,4.5,Yes
+Python,Diploma,36.4,10,8.6,Yes
+Web Development,10th,90.0,6,8.8,Yes
+Machine Learning,12th,88.8,20,6.5,Yes
+Python,10th,71.7,9,7.3,Yes
+DSA,Diploma,47.6,25,4.3,No
+Web Development,10th,49.8,3,8.0,Yes
+Machine Learning,10th,56.8,3,8.7,No
+Machine Learning,10th,90.9,16,8.7,Yes
+Python,10th,37.2,17,5.1,No
+DSA,Diploma,84.2,8,4.1,Yes
+Java,Degree,78.0,24,4.1,Yes
+DSA,Degree,78.8,14,7.5,Yes
+Python,Degree,42.4,20,8.9,Yes
+Java,Diploma,62.5,2,5.2,No
+Python,12th,61.0,25,8.4,Yes
+Machine Learning,10th,97.4,1,8.4,No
+Python,10th,38.6,15,4.9,No
+Web Development,12th,97.9,5,7.0,Yes
+Python,10th,39.8,18,5.0,Yes
+Web Development,12th,62.9,10,8.7,Yes
+Web Development,12th,68.2,9,5.6,Yes
+Python,10th,56.8,14,7.5,Yes
+Web Development,10th,47.8,5,8.2,Yes
+Web Development,12th,42.7,24,8.1,Yes
+Java,Degree,75.9,15,8.8,Yes
+Python,Diploma,52.5,13,5.5,Yes
+Python,Diploma,88.8,13,6.5,Yes
+DSA,Degree,37.8,7,5.9,No
+Machine Learning,10th,76.6,2,6.7,No
+Python,Diploma,93.1,9,8.1,Yes
+Python,Diploma,80.7,20,6.2,Yes
+Python,10th,69.9,24,8.7,Yes
+Machine Learning,Degree,61.7,24,6.8,Yes
+Java,Degree,64.4,8,4.7,Yes
+Web Development,10th,97.9,25,6.7,Yes
+DSA,10th,73.8,12,5.3,No
+Machine Learning,10th,42.8,19,7.3,Yes
+Java,Degree,64.2,15,4.0,Yes
+Web Development,Degree,75.2,18,5.1,Yes
+Python,Diploma,91.5,18,5.6,Yes
+Java,Diploma,83.3,9,5.3,Yes
+Java,12th,44.3,20,7.3,Yes
+Python,12th,78.1,15,6.9,Yes
+Java,10th,95.0,9,8.9,Yes
+Web Development,10th,72.8,12,4.5,Yes
+Python,10th,49.9,11,6.9,Yes
+DSA,10th,75.4,10,4.7,No
+Web Development,Diploma,96.4,21,5.9,Yes
+Web Development,10th,45.1,2,5.5,No
+Machine Learning,10th,41.7,7,8.0,No
+Machine Learning,Diploma,94.2,13,8.2,Yes
+Java,Degree,83.0,21,4.4,Yes
+Java,Degree,69.0,4,8.2,Yes
+Python,Degree,76.5,17,6.2,Yes
+Machine Learning,Diploma,92.4,11,5.2,Yes
+Web Development,12th,63.7,24,8.9,Yes
+DSA,Degree,57.8,12,6.8,Yes
+Web Development,Degree,73.1,15,7.9,Yes
+Java,12th,83.9,14,7.4,Yes
+Machine Learning,Diploma,85.1,11,5.6,No
+DSA,12th,71.3,21,8.4,Yes
+Java,Degree,36.0,4,6.1,Yes
+DSA,10th,43.0,2,8.2,No
+Java,10th,43.3,17,8.6,Yes
+Web Development,12th,60.3,18,5.2,Yes
+Web Development,Diploma,72.3,20,4.5,Yes
+Python,Diploma,94.8,14,7.2,Yes
+DSA,Diploma,82.7,23,4.7,Yes
+Machine Learning,10th,44.6,1,7.0,No
+DSA,Degree,55.2,6,6.5,Yes
+Python,12th,53.7,11,4.2,Yes
+Machine Learning,Degree,53.0,13,5.6,No
+Java,10th,86.3,24,8.4,Yes
+DSA,Diploma,71.2,20,5.6,Yes
+Java,10th,53.1,16,6.2,Yes
+Web Development,Diploma,97.3,25,4.5,Yes
+Web Development,12th,41.0,18,8.2,Yes
+Python,10th,95.5,18,6.7,Yes
+DSA,10th,58.3,10,8.7,Yes
+DSA,12th,87.4,10,8.6,Yes
+Python,Degree,91.0,16,5.3,Yes
+Web Development,10th,96.0,3,7.7,Yes
+Python,Diploma,44.9,11,5.4,Yes
+Machine Learning,10th,79.5,11,8.5,Yes
+Python,Diploma,47.0,18,7.3,Yes
+Python,10th,50.5,19,5.9,Yes
+Java,Diploma,64.6,16,8.1,Yes
+Web Development,12th,47.5,3,8.8,Yes
+Java,10th,62.4,16,6.8,Yes
+Java,10th,61.3,9,7.1,Yes
+Java,Diploma,65.5,22,8.8,Yes
+Java,Diploma,77.1,16,8.0,Yes
+Web Development,Degree,53.6,8,4.6,Yes
+Web Development,Degree,96.1,11,5.2,Yes
+Java,Degree,95.2,22,4.6,Yes
+Java,Degree,87.9,16,7.0,Yes
+Python,Diploma,51.9,7,8.4,Yes
+Python,Diploma,51.5,11,6.1,Yes
+DSA,Degree,51.4,2,5.3,No
+Web Development,10th,54.4,14,5.1,Yes
+Machine Learning,12th,84.1,4,8.7,Yes
+Web Development,12th,73.1,1,8.8,Yes
+DSA,10th,84.2,11,8.6,Yes
+Machine Learning,10th,76.3,17,5.1,Yes
+Java,Degree,89.2,8,5.5,Yes
+Web Development,Diploma,61.0,18,7.7,Yes
+Python,10th,82.6,17,4.5,Yes
+DSA,10th,44.9,10,4.1,No
+Java,10th,52.2,4,8.1,No
+DSA,12th,86.6,9,8.3,Yes
+Machine Learning,Degree,36.3,24,8.2,Yes
+Java,10th,81.4,13,5.0,Yes
+Web Development,Diploma,61.8,24,4.1,Yes
+Java,10th,51.6,21,6.9,Yes
+DSA,10th,49.0,14,6.8,No
+Machine Learning,12th,59.1,16,7.6,Yes
+Machine Learning,10th,63.5,19,8.9,Yes
+Java,Degree,58.3,19,4.5,Yes
+Java,10th,41.0,6,5.0,No
+Machine Learning,12th,40.3,13,7.1,No
+Machine Learning,12th,38.7,16,5.3,No
+Web Development,12th,37.3,23,6.8,Yes
+Python,Diploma,78.5,25,6.8,Yes
+DSA,Diploma,95.4,8,5.6,Yes
+Machine Learning,10th,93.0,14,7.5,Yes
+Python,12th,67.8,4,4.8,Yes
+Python,10th,90.8,16,4.9,Yes
+DSA,12th,82.2,18,6.1,Yes
+Python,Degree,97.7,24,8.6,Yes
+Machine Learning,Diploma,73.8,12,6.8,Yes
+Web Development,12th,85.6,23,5.9,Yes
+DSA,Degree,48.3,11,8.6,Yes
+Java,12th,68.0,16,4.0,Yes
+Java,Degree,39.2,1,5.6,No
+Python,Degree,55.9,2,7.1,Yes
+Python,Diploma,75.1,8,5.7,Yes
+Java,Diploma,52.9,14,6.9,Yes
+Machine Learning,Degree,93.9,18,6.7,Yes
+Python,12th,41.5,7,5.4,Yes
+Python,12th,85.2,19,7.2,Yes
+Machine Learning,Diploma,95.9,24,8.4,Yes
+DSA,12th,45.6,8,8.9,Yes
+Machine Learning,12th,44.0,16,8.4,No
+Python,12th,67.2,15,6.1,Yes
+Web Development,10th,50.2,13,5.9,Yes
+DSA,Diploma,54.6,17,5.6,No
+Machine Learning,12th,95.2,21,8.2,Yes
+DSA,Degree,65.9,9,7.4,Yes
+DSA,Diploma,46.2,12,8.3,Yes
+Web Development,Degree,48.5,18,8.4,Yes
+Java,Degree,58.6,24,9.0,Yes
+Web Development,12th,35.4,10,5.6,Yes
+Web Development,10th,73.2,2,7.2,Yes
+DSA,10th,97.7,23,5.3,Yes
+Machine Learning,10th,89.4,16,9.0,Yes
+DSA,12th,64.8,21,7.8,Yes
+Python,Diploma,36.8,23,4.8,Yes
+Java,10th,61.4,4,4.3,No
+Python,Diploma,41.1,18,5.4,Yes
+Machine Learning,10th,56.0,22,8.2,No
+Java,Diploma,67.5,22,6.0,Yes
+Python,10th,47.2,25,6.5,Yes
+Python,12th,62.9,9,7.0,Yes
+DSA,12th,75.0,1,5.6,Yes
+Python,Diploma,64.4,23,4.4,Yes
+Python,10th,92.8,6,7.6,Yes
+Machine Learning,10th,83.3,1,5.1,No
+Python,12th,54.4,22,7.2,Yes
+Java,12th,54.6,13,7.5,Yes
+Java,Diploma,61.1,7,5.4,Yes
+Web Development,Diploma,78.9,9,4.5,Yes
+Web Development,Diploma,83.7,17,6.2,Yes
+Java,10th,94.8,19,5.9,Yes
+Java,Degree,56.9,22,8.0,Yes
+Machine Learning,Diploma,40.7,25,5.1,No
+Web Development,10th,93.1,17,7.3,Yes
+Java,Degree,72.0,12,6.8,Yes
+Python,Diploma,79.2,21,5.8,Yes
+Java,Degree,65.0,11,7.2,Yes
+Web Development,Diploma,45.3,18,4.9,Yes
+Machine Learning,Degree,72.4,23,6.2,Yes
+Java,Diploma,80.6,20,5.7,Yes
+Web Development,10th,96.2,8,7.8,Yes
+Machine Learning,10th,61.5,25,5.3,Yes
+Machine Learning,10th,45.3,6,8.6,No
+Machine Learning,12th,94.9,19,7.8,Yes
+Web Development,10th,96.1,10,8.0,Yes
+Web Development,Degree,59.9,15,4.0,Yes
+Java,Diploma,54.4,6,5.2,Yes
+Python,12th,44.7,18,8.2,Yes
+DSA,12th,56.7,16,6.7,Yes
+Java,Degree,77.1,15,7.5,Yes
+Python,Degree,43.1,25,8.7,Yes
+Web Development,Diploma,86.6,24,8.4,Yes
+Machine Learning,10th,56.9,22,7.7,Yes
+Java,12th,83.4,12,5.8,Yes
+Python,Degree,92.6,21,5.2,Yes
+Python,12th,54.0,3,5.7,Yes
+DSA,12th,53.0,13,7.4,Yes
+Web Development,Degree,46.3,13,7.4,Yes
+DSA,10th,56.8,24,4.5,Yes
+Python,12th,55.1,19,6.5,Yes
+Python,Degree,76.2,22,6.0,Yes
+Web Development,Degree,51.3,21,4.6,Yes
+DSA,Diploma,84.2,23,5.7,Yes
+Web Development,10th,84.5,14,6.7,Yes
+Python,12th,35.4,23,7.0,Yes
+Machine Learning,Degree,62.4,15,5.4,Yes
+DSA,Degree,58.1,20,7.4,Yes
+Web Development,Diploma,83.3,1,6.7,Yes
+Web Development,Degree,36.1,11,5.5,Yes
+Python,Diploma,81.1,18,7.7,Yes
+Python,10th,42.9,5,7.2,Yes
+Web Development,Diploma,96.2,23,7.1,Yes
+Machine Learning,Degree,37.6,11,5.9,No
+Python,Degree,67.3,24,4.4,Yes
+Web Development,Degree,60.2,6,8.8,Yes
+Python,Degree,95.8,7,6.9,Yes
+Machine Learning,12th,78.7,2,5.9,No
+DSA,Diploma,82.1,25,4.9,Yes
+Python,Degree,92.3,22,5.4,Yes
+Java,10th,84.3,22,4.6,No
+Machine Learning,Diploma,41.1,8,4.1,No
+Python,Diploma,80.9,20,8.1,Yes
+Machine Learning,Diploma,69.1,16,8.6,Yes
+Web Development,Diploma,56.8,15,4.8,Yes
+DSA,12th,68.5,6,7.4,Yes
+Python,10th,74.8,18,8.9,Yes
+Machine Learning,Diploma,54.2,25,5.6,No
+Python,12th,74.4,6,7.1,Yes
+DSA,10th,82.3,10,6.8,Yes
+Java,Degree,93.0,5,5.9,Yes
+Python,10th,59.9,7,9.0,Yes
+Java,12th,83.3,24,8.9,Yes
+Web Development,12th,61.3,20,5.4,Yes
+Python,Diploma,66.6,18,6.0,Yes
+DSA,Degree,53.0,15,4.8,Yes
+DSA,Diploma,35.2,11,7.8,Yes
+Python,Degree,71.5,14,8.9,Yes
+Python,12th,43.7,20,6.5,Yes
+Machine Learning,Degree,94.6,11,7.0,Yes
+DSA,10th,95.0,1,7.7,Yes
+DSA,12th,88.6,6,6.3,Yes
+Java,12th,64.7,23,8.6,Yes
+Web Development,10th,91.4,7,6.9,Yes
+Machine Learning,Degree,97.4,6,8.9,Yes
+Python,Diploma,89.9,6,5.2,Yes
+Python,10th,82.2,22,7.4,Yes
+DSA,Degree,39.4,14,8.8,Yes
+Machine Learning,10th,80.1,20,7.2,Yes
+Python,Degree,65.3,24,4.3,Yes
+Python,Diploma,60.2,17,7.1,Yes
+Python,10th,44.2,9,7.8,Yes
+Python,12th,58.1,22,5.7,Yes
+DSA,12th,51.7,11,7.2,Yes
+DSA,12th,82.7,11,5.5,Yes
+DSA,Diploma,70.8,20,4.2,Yes
+Machine Learning,Diploma,36.6,12,6.8,Yes
+Web Development,12th,70.8,10,6.4,Yes
+Web Development,12th,81.9,23,4.6,Yes
+DSA,Diploma,75.1,1,8.3,Yes
+Java,10th,51.3,24,6.5,Yes
+Machine Learning,Degree,65.0,6,8.9,Yes
+Machine Learning,Diploma,68.0,13,8.3,Yes
+Java,Degree,46.0,13,4.1,Yes
+Web Development,12th,54.5,8,4.8,Yes
+Python,12th,57.5,15,6.8,Yes
+Python,12th,81.7,12,7.3,Yes
+Python,Diploma,67.0,9,6.8,Yes
+Machine Learning,10th,96.1,2,6.2,Yes
+Java,Diploma,85.2,6,7.4,Yes
+Java,12th,78.4,15,4.9,Yes
+Web Development,Diploma,40.8,7,7.7,Yes
+Java,Diploma,38.8,8,5.2,Yes
+DSA,Degree,41.2,2,5.6,No
+Java,Degree,42.3,3,6.4,No
+Machine Learning,12th,72.7,10,6.8,Yes
+Python,Degree,84.0,7,6.9,Yes
+DSA,10th,50.9,14,7.0,No
+Java,Diploma,67.0,17,5.4,Yes
+Web Development,12th,56.5,22,6.8,Yes
+DSA,10th,96.6,6,6.4,No
+Machine Learning,Degree,66.2,6,4.3,No
+Web Development,10th,93.3,15,5.7,Yes
+Java,12th,84.1,25,5.2,Yes
+Web Development,Diploma,83.3,16,4.5,Yes
+Machine Learning,12th,71.0,5,5.6,No
+DSA,12th,88.7,20,7.3,Yes
+Machine Learning,Degree,76.2,14,7.9,Yes
+Web Development,Degree,93.9,10,5.9,Yes
+Web Development,Diploma,63.3,14,6.8,Yes
+Python,Degree,38.5,14,5.8,Yes
+DSA,Diploma,36.2,23,5.0,Yes
+Web Development,Diploma,87.5,1,5.6,Yes
+Web Development,12th,85.2,20,6.5,Yes
+Python,10th,50.3,11,7.6,Yes
+Machine Learning,Degree,95.0,2,7.9,Yes
+DSA,12th,52.6,20,6.9,Yes
+Python,Diploma,52.4,12,6.2,Yes
+DSA,12th,90.5,3,5.6,Yes
+DSA,12th,90.1,19,5.5,Yes
+Python,Degree,50.4,19,6.7,Yes
+Machine Learning,Diploma,78.4,5,7.9,No
+Web Development,Diploma,92.0,15,7.7,Yes
+Web Development,Degree,49.3,12,5.7,Yes
+Web Development,Diploma,73.0,1,4.7,Yes
+DSA,Degree,85.8,2,8.2,Yes
+Machine Learning,Diploma,36.0,14,9.0,Yes
+Web Development,Degree,52.8,11,7.2,Yes
+Machine Learning,10th,96.4,25,4.6,No
+Machine Learning,10th,71.2,15,7.1,Yes
+Python,Degree,86.5,15,6.3,Yes
+Java,Diploma,39.6,21,6.9,Yes
+DSA,10th,60.3,10,4.0,Yes
+Python,10th,49.2,14,4.8,Yes
+Machine Learning,Diploma,68.5,21,7.3,Yes
+Machine Learning,Diploma,91.3,23,8.3,Yes
+Java,12th,54.4,4,4.1,Yes
+Python,12th,69.0,3,5.6,Yes
+Java,12th,47.7,6,6.1,Yes
+Java,Diploma,36.7,15,4.6,Yes
+Python,Degree,89.7,24,5.0,Yes
+DSA,Degree,47.5,25,5.9,Yes
+Python,12th,66.9,19,7.6,Yes
+Java,10th,94.3,24,7.0,Yes
+Web Development,Degree,47.0,3,8.0,Yes
+Web Development,10th,94.5,1,4.0,Yes
+DSA,10th,57.3,10,8.2,Yes
+Web Development,12th,98.0,3,7.3,Yes
+DSA,10th,94.9,9,7.6,Yes
+Python,12th,88.4,6,6.8,Yes
+Java,12th,78.8,25,4.2,Yes
+Java,Diploma,58.4,14,8.1,Yes
+Java,12th,81.7,22,4.9,Yes
+Python,12th,36.9,7,5.5,Yes
+Web Development,Diploma,36.8,1,5.7,Yes
+Python,12th,92.6,2,6.7,Yes
+Machine Learning,12th,45.0,1,5.7,No
+DSA,10th,42.1,16,6.3,No
+Machine Learning,Degree,43.5,20,8.0,Yes
+DSA,Degree,91.7,9,4.6,Yes
+Web Development,10th,65.1,24,8.2,Yes
+Java,12th,67.4,5,5.1,No
+Python,Degree,52.8,20,4.5,Yes
+Java,Diploma,55.7,15,7.3,Yes
+Machine Learning,Diploma,82.9,5,5.6,No
+Java,10th,82.1,13,7.2,Yes
+Java,10th,44.0,2,8.2,No
+DSA,Diploma,35.7,16,6.4,Yes
+Machine Learning,Degree,63.5,7,6.3,Yes
+DSA,10th,81.9,21,7.8,Yes
+Web Development,12th,51.1,16,7.9,Yes
+Python,Diploma,83.1,9,4.3,Yes
+Python,12th,41.0,15,8.2,Yes
+Web Development,12th,90.0,10,6.3,Yes
+Python,12th,60.0,17,5.0,Yes
+Java,10th,47.5,24,5.8,No
+Java,10th,85.4,12,6.7,Yes
+Machine Learning,12th,58.6,4,7.4,No
+Machine Learning,12th,88.1,25,7.6,Yes
+Machine Learning,Degree,89.1,9,4.2,Yes
+DSA,Diploma,59.6,17,8.9,Yes
+DSA,Diploma,43.6,10,4.0,No
+Machine Learning,Diploma,48.2,24,7.1,Yes
+Python,Degree,43.8,16,8.1,Yes
+Java,Degree,84.5,21,6.1,Yes
+Java,Diploma,39.4,9,4.7,No
+Machine Learning,12th,48.0,5,7.4,No
+Python,10th,67.8,17,4.5,Yes
+DSA,12th,76.6,10,8.1,Yes
+Machine Learning,Degree,44.7,25,8.6,Yes
+Web Development,10th,59.0,9,4.6,Yes
+Machine Learning,12th,90.2,23,8.3,Yes
+Web Development,12th,67.9,3,9.0,Yes
+Machine Learning,Diploma,50.2,22,6.5,Yes
+DSA,Degree,38.6,4,8.3,No
+Web Development,Diploma,75.3,11,6.1,Yes
+Web Development,10th,35.8,23,8.0,Yes
+DSA,12th,72.2,22,5.3,Yes
+DSA,Degree,73.2,22,5.9,Yes
+Machine Learning,10th,71.3,4,8.8,No
+Machine Learning,Degree,86.4,23,7.7,Yes
+DSA,Degree,71.1,17,4.2,Yes
+DSA,10th,48.6,6,4.1,No
+Python,Diploma,93.0,1,7.6,Yes
+Web Development,Diploma,86.6,12,5.8,Yes
+Web Development,Degree,84.4,11,6.3,Yes
+Web Development,12th,48.2,25,8.3,Yes
+DSA,Diploma,84.2,6,8.2,Yes
+Web Development,Diploma,73.8,24,8.0,Yes
+Web Development,Diploma,41.4,24,4.5,Yes
+Machine Learning,Degree,75.3,25,5.9,Yes
+DSA,Diploma,56.2,15,8.5,Yes
+Java,Diploma,36.0,7,6.9,Yes
+Machine Learning,Diploma,82.7,18,4.9,Yes
+Python,12th,40.9,23,7.0,Yes
+DSA,Diploma,44.2,11,6.7,Yes
+DSA,10th,88.2,24,8.1,Yes
+Web Development,10th,55.4,8,6.2,Yes
+Machine Learning,12th,77.1,9,4.1,No
+Java,12th,90.1,15,7.2,Yes
+Python,Diploma,50.4,1,8.3,Yes
+DSA,Degree,70.0,19,5.0,Yes
+Machine Learning,Degree,74.5,13,7.7,Yes
+Web Development,Diploma,62.2,12,8.5,Yes
+Web Development,Diploma,39.9,23,4.7,Yes
+Java,12th,41.1,17,7.5,Yes
+Python,12th,80.4,23,7.5,Yes
+Java,Degree,52.0,2,6.3,Yes
+Machine Learning,Degree,39.1,6,4.1,No
+Python,Diploma,65.0,23,4.7,Yes
+Python,Diploma,70.9,24,4.1,Yes
+DSA,12th,97.1,7,7.3,Yes
+Web Development,Diploma,49.7,17,8.7,Yes
+Machine Learning,Diploma,89.4,20,4.3,Yes
+Machine Learning,10th,83.8,3,7.1,Yes
+Java,12th,50.7,20,7.9,Yes
+Java,10th,75.9,16,7.6,Yes
+Python,Degree,71.2,22,5.9,Yes
+DSA,12th,88.4,6,4.5,No
+DSA,Diploma,66.5,6,5.3,No
+Web Development,10th,56.4,25,4.5,Yes
+Machine Learning,10th,96.9,2,7.4,No
+Python,10th,35.3,13,5.5,Yes
+Machine Learning,Diploma,89.1,6,4.9,No
+Java,12th,96.5,4,8.4,Yes
+Machine Learning,Diploma,71.2,15,7.5,Yes
+Java,12th,86.3,15,4.2,Yes
+Machine Learning,10th,85.9,10,8.7,Yes
+Java,12th,91.7,16,5.0,Yes
+Machine Learning,Diploma,94.1,22,6.7,Yes
+DSA,10th,77.1,3,5.7,No
+Java,Degree,46.9,13,4.2,No
+DSA,10th,88.4,3,7.3,No
+Machine Learning,Degree,82.7,21,5.0,Yes
+DSA,12th,53.5,21,6.1,Yes
+Python,Degree,36.5,4,5.6,No
+DSA,Diploma,66.3,25,5.4,Yes
+Python,10th,46.8,3,5.5,Yes
+Machine Learning,12th,75.4,24,4.2,No
+Web Development,Degree,46.9,18,4.3,Yes
+DSA,12th,67.1,22,7.5,Yes
+Python,Degree,94.8,8,7.6,Yes
+Java,Degree,48.0,21,7.1,Yes
+DSA,12th,91.7,4,8.6,Yes
+Java,Diploma,97.0,13,8.1,Yes
+DSA,10th,44.8,20,5.2,No
+DSA,Diploma,47.9,21,7.7,Yes
+Python,Degree,86.9,13,5.4,Yes
+DSA,Diploma,72.8,21,7.5,Yes
+DSA,12th,76.8,8,4.4,Yes
+Java,Degree,39.2,18,5.6,Yes
+Web Development,Degree,52.9,10,5.4,Yes
+Python,10th,59.9,7,8.8,Yes
+DSA,12th,43.0,2,6.3,No
+Java,10th,87.5,6,4.4,Yes
+Python,12th,62.5,12,6.2,Yes
+Machine Learning,10th,76.8,17,7.8,Yes
+Java,Diploma,37.8,1,8.7,No
+Web Development,12th,57.1,7,8.5,Yes
+DSA,12th,94.6,17,4.3,Yes
+Java,Diploma,76.5,15,4.1,Yes
+Java,Diploma,70.1,5,6.7,Yes
+Python,10th,60.8,18,4.1,Yes
+Web Development,Diploma,37.4,4,7.4,Yes
+Python,10th,86.3,25,6.8,Yes
+Python,10th,36.2,16,8.7,Yes
+Web Development,Degree,63.3,24,5.2,Yes
+Web Development,Diploma,96.7,21,6.3,Yes
+Java,Degree,68.8,12,5.1,Yes
+Java,Degree,97.9,6,5.8,Yes
+Web Development,12th,37.7,14,7.6,Yes
+Java,Degree,42.9,21,5.8,Yes
+DSA,Degree,64.0,15,6.2,Yes
+Web Development,Diploma,55.5,13,4.7,Yes
+Java,12th,79.9,19,5.0,Yes
+Machine Learning,Diploma,91.7,18,8.3,Yes
+Web Development,Diploma,48.5,5,6.4,Yes
+DSA,Diploma,92.0,25,8.4,Yes
+Java,12th,56.3,6,7.3,Yes
+DSA,12th,94.4,1,7.5,Yes
+Java,Diploma,97.0,22,6.8,Yes
+DSA,12th,44.5,11,6.3,Yes
+Java,Degree,54.9,25,7.1,Yes
+Python,10th,84.6,3,4.1,Yes
+Python,Diploma,88.7,11,8.7,Yes
+Java,12th,54.4,3,5.8,Yes
+Machine Learning,Degree,64.9,23,4.9,Yes
+Machine Learning,12th,91.8,5,4.8,No
+Machine Learning,Degree,45.0,18,7.1,Yes
+Web Development,12th,96.5,22,8.7,Yes
+Python,10th,43.5,13,6.4,Yes
+Python,Diploma,93.6,19,6.9,Yes
+Python,Degree,94.6,19,5.7,Yes
+Python,Diploma,39.3,5,7.1,Yes
+Java,10th,97.6,22,5.0,Yes
+Web Development,10th,57.3,16,4.1,Yes
+DSA,12th,58.0,9,5.0,Yes
+Machine Learning,10th,65.8,6,4.3,No
+Web Development,Diploma,63.3,14,5.7,Yes
+DSA,10th,56.0,2,4.7,No
+Machine Learning,10th,81.3,1,5.5,No
+DSA,Degree,59.5,23,7.4,Yes
+Web Development,Diploma,85.6,14,6.0,Yes
+Web Development,Diploma,69.8,16,5.4,Yes
+DSA,10th,85.7,11,8.3,Yes
+Python,12th,85.8,4,5.2,Yes
+Python,12th,71.0,8,7.9,Yes
+Python,10th,81.4,11,8.4,Yes
+Java,Degree,74.8,11,7.9,Yes
+Python,10th,79.4,7,8.6,Yes
+Java,10th,80.3,3,4.0,No
+Java,12th,38.1,3,5.9,No
+Java,Degree,86.5,23,8.9,Yes
+Java,Degree,53.1,22,7.0,Yes
+DSA,12th,67.0,3,4.9,No
+Java,12th,79.1,23,7.8,Yes
+Web Development,12th,45.2,21,8.2,Yes
+DSA,Diploma,48.8,9,8.1,Yes
+Machine Learning,10th,76.3,22,5.3,Yes
+Python,10th,39.0,12,8.5,Yes
+DSA,10th,77.5,23,6.2,Yes
+Python,Diploma,72.1,12,7.5,Yes
+Python,Diploma,80.8,11,6.3,Yes
+DSA,Diploma,66.5,25,6.4,Yes
+Java,12th,72.0,2,7.5,Yes
+DSA,Diploma,93.2,13,6.3,Yes
+DSA,12th,44.0,25,5.9,Yes
+Java,Diploma,59.0,21,4.7,Yes
+DSA,12th,44.5,6,5.1,No
+DSA,12th,52.1,7,4.1,No
+Web Development,Diploma,49.3,16,7.0,Yes
+DSA,12th,65.7,22,4.3,Yes
+Python,Diploma,79.5,20,5.4,Yes
+DSA,12th,61.2,1,8.8,Yes
+Web Development,Diploma,78.1,14,7.1,Yes
+Machine Learning,Diploma,56.5,12,8.0,Yes
+Web Development,Degree,39.0,15,5.9,Yes
+Web Development,12th,92.3,11,7.2,Yes
+DSA,Diploma,70.0,19,8.0,Yes
+Java,Diploma,84.2,19,8.9,Yes
+Machine Learning,12th,86.2,8,6.4,No
+Python,Diploma,67.2,4,5.9,Yes
+Web Development,10th,68.3,15,7.0,Yes
+Web Development,10th,63.3,25,5.0,Yes
+Java,Diploma,88.4,2,6.4,Yes
+Python,Diploma,57.4,20,6.4,Yes
+Web Development,Diploma,65.5,11,7.0,Yes
+Java,10th,53.6,2,7.7,No
+Machine Learning,Diploma,50.6,13,6.1,Yes
+Python,Diploma,51.4,5,5.5,Yes
+DSA,10th,58.2,25,8.5,Yes
+DSA,12th,72.4,25,5.6,Yes
+DSA,Diploma,47.5,20,6.3,Yes
+Java,Diploma,95.2,4,4.3,No
+DSA,Diploma,43.9,24,5.9,No
+DSA,Diploma,59.9,11,7.1,Yes
+Web Development,Diploma,70.6,19,4.2,Yes
+Java,Degree,39.0,3,4.7,No
+Java,12th,40.8,12,8.9,Yes
+DSA,Diploma,82.3,16,6.0,Yes
+DSA,Degree,78.8,18,8.1,Yes
+DSA,12th,42.3,9,5.1,No
+Machine Learning,10th,38.3,23,5.1,No
+Java,12th,94.8,5,6.5,Yes
+DSA,10th,67.1,10,6.5,Yes
+DSA,10th,37.5,19,4.2,No
+DSA,10th,57.0,3,6.9,No
+Java,Degree,48.4,18,4.0,Yes
+Machine Learning,Diploma,51.7,12,6.6,No
+Java,Diploma,56.1,11,8.5,Yes
+Web Development,Degree,36.8,20,8.8,Yes
+DSA,12th,46.6,2,5.9,No
+Java,12th,82.9,24,7.7,Yes
+Java,Diploma,57.7,2,7.2,Yes
+Web Development,12th,67.2,10,4.1,Yes
+Web Development,12th,66.5,24,5.9,Yes
+DSA,12th,93.0,16,6.8,Yes
+Java,10th,73.8,1,8.3,Yes
+Python,Diploma,93.6,10,6.2,Yes
+Java,10th,38.4,7,7.2,Yes
+Web Development,10th,52.6,21,4.1,Yes
+Python,Diploma,43.9,15,8.7,Yes
+Java,10th,92.9,24,8.8,Yes
+DSA,12th,35.9,3,7.6,No
+Machine Learning,Diploma,52.0,23,6.8,No
+Java,12th,39.1,22,5.9,No
+DSA,Degree,61.0,1,6.9,Yes
+Python,Diploma,79.7,24,6.4,Yes
+Python,Diploma,95.7,7,5.2,Yes
+Python,10th,90.0,14,6.8,Yes
+Java,10th,53.1,3,7.0,No
+DSA,12th,58.5,12,7.6,Yes
+Web Development,Diploma,60.6,19,6.0,Yes
+Web Development,Diploma,44.3,22,7.8,Yes
+Machine Learning,Degree,57.7,14,4.4,No
+Java,Diploma,93.3,21,6.3,Yes
+Java,10th,56.6,21,4.7,No
+Java,12th,96.6,7,8.1,Yes
+DSA,10th,97.4,18,4.2,No
+Python,Diploma,93.9,22,8.7,Yes
+Web Development,Degree,42.4,24,8.2,Yes
+DSA,Degree,48.8,12,7.7,Yes
+Python,12th,75.3,15,4.8,Yes
+Java,10th,91.3,17,8.0,Yes
+Python,Diploma,50.2,13,5.5,Yes
+Python,12th,36.5,1,5.5,No
+Python,10th,51.0,4,6.1,Yes
+DSA,10th,79.0,10,5.7,No
+Web Development,Degree,74.0,16,7.2,Yes
+DSA,10th,66.5,12,4.2,Yes
+DSA,10th,61.6,19,7.1,Yes
+DSA,10th,58.9,16,7.8,Yes
+Web Development,10th,40.2,24,8.2,Yes
+Python,Degree,58.9,11,5.2,Yes
+Python,Diploma,54.5,25,7.5,Yes
+Machine Learning,Degree,41.0,22,4.6,Yes
+Python,Degree,39.4,6,6.3,Yes
+DSA,10th,51.0,4,7.5,No
+DSA,Diploma,88.8,2,5.5,No
+Python,12th,96.0,3,5.0,Yes
+Python,Degree,83.9,21,8.5,Yes
+Python,Diploma,46.5,11,8.3,Yes
+DSA,12th,80.0,23,8.7,Yes
+Java,12th,43.3,20,6.8,Yes
+Web Development,Degree,36.3,17,8.5,Yes
+Machine Learning,10th,61.4,2,5.4,No
+DSA,10th,39.1,9,8.4,Yes
+DSA,Degree,66.9,8,8.5,Yes
+Python,10th,45.2,19,4.9,Yes
+Machine Learning,Diploma,70.1,16,4.3,Yes
+Java,Degree,42.3,2,5.2,No
+Java,Degree,35.7,2,6.6,No
+Machine Learning,Diploma,71.9,1,5.5,No
+Web Development,12th,89.2,7,4.9,Yes
+DSA,12th,41.2,13,6.8,Yes
+Python,12th,77.0,17,4.7,Yes
+DSA,10th,70.7,8,7.1,Yes
+Web Development,12th,87.2,14,4.3,Yes
+Web Development,Degree,36.7,22,7.6,Yes
+DSA,12th,82.2,5,6.4,Yes
+Machine Learning,Degree,75.7,25,7.2,Yes
+Machine Learning,Diploma,66.3,3,6.2,No
+Python,10th,79.4,25,4.7,Yes
+Web Development,Diploma,59.8,15,7.3,Yes
+Web Development,Diploma,87.7,20,5.6,Yes
+DSA,Degree,59.3,23,6.9,Yes
+Machine Learning,12th,64.6,3,7.5,Yes
+Machine Learning,10th,50.9,9,8.7,No
+Machine Learning,12th,54.7,11,8.5,Yes
+Web Development,Diploma,47.1,11,6.6,Yes
+Web Development,Degree,77.2,7,7.8,Yes
+Java,Diploma,47.0,22,5.8,Yes
+Web Development,12th,85.3,19,6.6,Yes
+Web Development,12th,48.0,21,8.2,Yes
+DSA,Diploma,50.5,16,7.6,Yes
+DSA,Diploma,44.2,20,4.4,No
+DSA,Degree,35.2,7,8.1,No
+DSA,Degree,93.9,18,6.9,Yes
+Machine Learning,Degree,47.5,2,8.9,Yes
+DSA,10th,65.0,13,5.6,No
+Python,Diploma,82.9,2,4.2,No
+Python,Diploma,43.0,4,8.6,Yes
+Java,10th,91.2,19,4.3,No
+Machine Learning,Diploma,52.9,8,5.2,No
+Machine Learning,Diploma,93.5,12,8.2,Yes
+Machine Learning,Diploma,83.0,6,8.0,Yes
+Java,10th,95.1,3,6.9,Yes
+Web Development,Degree,42.8,8,8.2,Yes
+DSA,12th,91.2,8,5.4,Yes
+Web Development,Degree,71.5,20,8.2,Yes
+Java,10th,88.4,14,7.6,Yes
+DSA,Degree,36.5,25,5.4,Yes
+DSA,Degree,84.7,17,5.7,Yes
+Machine Learning,Degree,87.8,20,5.0,Yes
+Python,Degree,45.6,13,5.0,Yes
+DSA,Diploma,50.7,10,8.5,Yes
+DSA,10th,78.2,19,5.2,Yes
+DSA,10th,59.5,12,5.8,No
+DSA,Degree,92.3,3,6.2,Yes
+Web Development,Diploma,92.4,9,6.4,Yes
+Machine Learning,12th,88.3,13,5.8,Yes
+Python,12th,40.8,23,6.8,Yes
+Machine Learning,Diploma,63.5,10,4.7,No
+Java,12th,60.8,6,6.6,Yes
+Python,10th,71.1,24,4.9,Yes
+DSA,12th,49.9,7,7.0,No
+Python,Diploma,86.5,6,6.7,Yes
+Machine Learning,Diploma,80.6,5,6.7,No
+Python,Diploma,88.9,25,5.4,Yes
+Machine Learning,10th,59.8,6,4.2,No
+Java,12th,89.3,12,6.9,Yes
+Java,Degree,46.0,4,7.6,No
+Machine Learning,10th,39.2,13,4.7,No
+Machine Learning,Degree,77.7,13,6.8,Yes
+Machine Learning,Degree,95.6,17,5.8,Yes
+DSA,Diploma,68.0,14,4.8,Yes
+Java,10th,48.0,20,9.0,Yes
+Python,Degree,59.1,10,5.9,Yes
+Java,10th,48.6,25,7.2,No
+Machine Learning,12th,75.9,10,6.0,Yes
+Java,Degree,50.9,13,6.3,Yes
+Java,Degree,43.2,2,5.2,No
+Python,Diploma,58.6,12,6.3,Yes
+DSA,10th,72.7,12,8.1,Yes
+Python,Degree,39.3,11,5.0,Yes
+Java,10th,97.5,5,7.7,Yes
+Python,10th,67.1,21,6.6,Yes
+DSA,Diploma,85.3,15,5.7,Yes
+Web Development,10th,85.5,19,4.6,Yes
+DSA,Degree,83.1,2,7.3,Yes
+Machine Learning,10th,97.9,5,8.7,No
+DSA,Diploma,44.1,25,8.6,Yes
+DSA,Diploma,59.8,2,4.2,No
+Java,12th,61.4,7,6.1,Yes
+Java,Degree,69.5,9,9.0,Yes
+Python,12th,89.1,9,7.6,Yes
+Java,Degree,92.7,6,8.6,Yes
+Python,Degree,86.1,11,7.1,Yes
+DSA,Diploma,71.4,18,8.4,Yes
+Web Development,Diploma,68.2,22,7.4,Yes
+Machine Learning,Diploma,85.8,25,8.5,Yes
+Python,Degree,65.5,11,8.7,Yes
+DSA,10th,95.0,10,8.0,Yes
+Java,12th,88.2,8,8.4,Yes
+Java,10th,78.9,17,5.8,Yes
+DSA,Diploma,53.8,8,4.8,No
+Python,Diploma,93.3,2,6.2,Yes
+Java,Degree,64.8,1,5.7,No
+Web Development,12th,65.7,16,8.6,Yes
+Java,Degree,62.1,8,5.4,Yes
+Java,Diploma,45.0,11,7.0,Yes
+Python,10th,40.2,24,4.0,Yes
+DSA,10th,93.9,23,7.2,Yes
+Python,Degree,46.2,5,5.5,Yes
+Web Development,10th,37.5,10,5.7,Yes
+Machine Learning,10th,97.3,20,4.0,Yes
+Java,Degree,86.9,16,4.5,Yes
+Machine Learning,10th,87.4,10,4.7,No
+Web Development,12th,75.5,23,6.6,Yes
+Java,Diploma,37.0,11,7.3,Yes
+DSA,Diploma,95.0,10,5.5,Yes
+DSA,Degree,85.8,8,8.0,Yes
+Web Development,12th,50.2,5,7.5,Yes
+Python,10th,44.3,15,4.6,Yes
+Web Development,Diploma,78.3,19,5.2,Yes
+DSA,10th,93.6,22,8.7,Yes
+Machine Learning,Diploma,94.1,7,8.5,Yes
+Web Development,12th,59.6,12,4.3,Yes
+Web Development,Degree,46.8,16,6.3,Yes
+Web Development,Degree,43.4,11,7.7,Yes
+Web Development,12th,35.5,6,8.8,Yes
+DSA,Diploma,44.3,5,5.2,No
+Web Development,12th,80.4,14,4.2,Yes
+Web Development,Diploma,85.4,12,5.7,Yes
+Machine Learning,12th,48.3,11,7.4,Yes
+Machine Learning,Diploma,68.4,17,9.0,Yes
+Machine Learning,12th,62.4,24,8.0,Yes
+Machine Learning,Diploma,68.9,25,6.3,Yes
+Python,Degree,72.1,3,6.4,Yes
+DSA,12th,93.2,19,5.1,Yes
+Python,12th,77.1,19,5.3,Yes
+Machine Learning,12th,37.6,15,5.2,No
+Python,10th,85.6,9,6.7,Yes
+DSA,10th,66.6,24,8.0,Yes
+Web Development,10th,66.3,19,5.1,Yes
+Web Development,10th,88.9,13,6.8,Yes
+Machine Learning,12th,35.9,14,4.4,No
+DSA,10th,41.3,24,7.7,No
+Web Development,Diploma,61.2,14,5.0,Yes
+Python,Diploma,54.5,18,7.5,Yes
+Python,12th,90.0,1,8.8,Yes
+Web Development,12th,42.1,15,5.7,Yes
+Machine Learning,Degree,67.2,16,7.3,Yes
+Python,Diploma,84.7,12,4.9,Yes
+Machine Learning,Diploma,80.7,20,8.0,Yes
+Python,10th,45.2,11,4.8,Yes
+Machine Learning,12th,65.2,25,7.2,Yes
+DSA,Degree,41.5,17,7.9,Yes
+Java,12th,74.1,16,7.9,Yes
+Python,12th,87.6,25,6.5,Yes
+DSA,Diploma,75.5,7,8.5,Yes
+Java,10th,71.0,1,8.9,Yes
+Web Development,Degree,82.2,1,8.8,Yes
+Python,12th,88.1,20,6.6,Yes
+Machine Learning,12th,64.8,18,9.0,Yes
+Web Development,10th,74.4,2,7.9,Yes
+Java,Diploma,68.8,14,5.5,Yes
+Python,Diploma,76.9,5,7.5,Yes
+Java,Diploma,56.4,14,8.9,Yes
+Web Development,10th,66.4,24,5.5,Yes
+Web Development,Diploma,46.6,3,8.3,Yes
+Machine Learning,10th,57.8,4,8.9,No
+Web Development,10th,46.5,7,6.9,Yes
+Python,Diploma,54.6,25,6.8,Yes
+Python,Diploma,92.1,22,5.5,Yes
+Python,Diploma,92.9,14,4.5,Yes
+Python,12th,39.3,19,4.0,Yes
+Python,Degree,86.0,13,6.7,Yes
+Machine Learning,12th,40.2,6,4.9,No
+Python,10th,64.6,24,7.5,Yes
+Machine Learning,12th,97.3,1,7.4,Yes
+Machine Learning,12th,66.0,8,4.3,No
+DSA,12th,87.0,10,5.7,Yes
+Machine Learning,Degree,92.4,10,5.3,Yes
+Python,Degree,51.1,20,6.5,Yes
+DSA,12th,82.0,23,4.6,Yes
+Machine Learning,10th,95.9,8,4.7,No
+Java,10th,81.1,22,6.0,Yes
+Web Development,10th,71.2,21,5.1,Yes
+Python,Degree,41.7,7,6.2,Yes
+Python,Diploma,55.5,14,5.9,Yes
+Web Development,Degree,76.8,21,4.7,Yes
+Java,12th,65.9,9,6.2,Yes
+DSA,Degree,45.0,2,7.7,Yes
+Java,Degree,42.0,10,4.7,No
+DSA,10th,64.8,25,6.6,Yes
+Web Development,Diploma,75.6,15,5.0,Yes
+DSA,Degree,52.0,16,5.1,Yes
+Python,12th,75.6,13,5.1,Yes
+Machine Learning,12th,41.9,24,5.9,No
+Python,Diploma,89.3,17,8.0,Yes
+Python,10th,70.7,4,5.2,Yes
+Java,12th,74.5,17,4.0,Yes
+Web Development,Degree,70.8,1,6.4,Yes
+Web Development,Degree,50.8,9,6.9,Yes
+Machine Learning,Diploma,41.1,16,7.1,Yes
+Web Development,10th,89.0,12,6.4,Yes
+Web Development,Degree,49.3,18,4.1,Yes
+Machine Learning,12th,49.6,2,5.0,No
+Python,10th,77.9,18,6.2,Yes
+Java,12th,58.4,2,5.3,Yes
+DSA,10th,97.5,21,6.9,Yes
+Java,10th,56.5,8,7.1,Yes
+Web Development,12th,37.8,23,5.4,Yes
+Python,Degree,86.5,7,8.0,Yes
+Python,10th,66.7,8,8.6,Yes
+DSA,Diploma,93.9,25,6.3,Yes
+Python,10th,96.8,19,4.1,Yes
+Java,12th,49.8,2,7.7,No
+Java,12th,43.4,15,4.3,No
+Machine Learning,12th,37.0,24,8.6,No
+Web Development,Degree,44.7,3,8.2,Yes
+DSA,10th,45.8,2,6.7,No
+DSA,10th,40.3,6,5.1,No
+Python,Degree,49.4,6,5.3,Yes
+Machine Learning,Diploma,90.8,6,8.1,Yes
+Machine Learning,12th,95.1,14,4.9,Yes
+DSA,Diploma,54.9,20,5.1,Yes
+Python,12th,60.6,13,7.9,Yes
+Python,10th,85.2,5,8.5,Yes
+Machine Learning,10th,70.3,13,8.5,Yes
+Java,10th,67.6,18,8.4,Yes
+Java,10th,67.0,20,6.7,Yes
+Machine Learning,10th,56.4,18,4.5,No
+Machine Learning,12th,87.2,2,6.1,Yes
+Java,12th,85.6,8,7.5,Yes
+Java,Degree,39.5,24,7.2,Yes
+Web Development,Degree,45.4,9,9.0,Yes
+Python,10th,84.1,25,7.3,Yes
+Python,10th,55.3,25,7.7,Yes
+Python,10th,78.3,16,8.8,Yes
+Machine Learning,Diploma,38.6,21,7.7,Yes
+Java,Diploma,54.7,22,4.6,Yes
+Web Development,Diploma,51.4,3,6.7,Yes
+Machine Learning,Degree,53.1,17,8.6,Yes
+Java,Diploma,66.6,2,5.6,No
+Machine Learning,Degree,64.4,2,7.0,Yes
+Web Development,12th,58.8,21,5.7,Yes
+Machine Learning,Diploma,68.4,13,5.9,No
+DSA,12th,85.3,17,5.1,Yes
+Python,Diploma,54.5,6,7.9,Yes
+Python,10th,74.4,2,6.0,Yes
+Machine Learning,Degree,73.9,1,7.9,Yes
+Machine Learning,12th,42.9,2,5.3,No
+Python,Degree,50.9,17,4.6,Yes
+Machine Learning,10th,51.5,24,5.3,No
+Java,Degree,66.4,8,6.6,Yes
+Java,10th,60.2,8,4.8,No
+DSA,Diploma,80.7,17,6.9,Yes
+Web Development,Degree,53.7,1,5.2,No
+Java,Diploma,80.5,17,6.2,Yes
+Web Development,10th,64.1,2,8.1,Yes
+DSA,12th,57.3,25,5.9,Yes
+Python,12th,60.4,8,7.6,Yes
+Machine Learning,12th,53.5,24,4.1,No
+DSA,Diploma,60.9,9,8.3,Yes
+Machine Learning,10th,83.6,24,4.5,No
+Machine Learning,12th,87.3,9,5.7,No
+DSA,10th,77.4,11,4.2,Yes
+Python,Diploma,50.0,7,5.0,Yes
+Web Development,12th,87.2,9,6.9,Yes
+Python,Degree,80.9,5,8.0,Yes
+Machine Learning,Degree,68.2,24,8.4,Yes
+Python,12th,50.2,3,7.2,Yes
+Java,12th,60.5,11,9.0,Yes
+DSA,10th,80.6,3,8.6,Yes
+Machine Learning,Degree,82.8,11,9.0,Yes
+Machine Learning,Degree,84.1,24,8.3,Yes
+Python,12th,48.1,1,9.0,Yes
+Python,Diploma,84.1,4,6.7,Yes
+Machine Learning,10th,50.4,13,5.7,No
+DSA,Diploma,80.9,20,4.6,Yes
+DSA,10th,90.6,22,5.1,No
+Web Development,12th,90.8,3,5.6,Yes
+Python,Diploma,41.9,10,5.1,Yes
+DSA,Diploma,87.8,19,4.7,Yes
+Java,12th,86.3,6,8.7,Yes
+Machine Learning,12th,39.6,15,5.4,No
+Python,10th,51.1,2,7.5,Yes
+Web Development,12th,67.7,14,8.7,Yes
+Web Development,10th,84.0,11,5.2,Yes
+DSA,Degree,95.9,24,4.2,Yes
+Python,12th,61.9,1,8.7,Yes
+Python,12th,57.8,13,8.4,Yes
+Python,Degree,44.7,15,4.4,Yes
+Java,10th,95.0,25,5.1,Yes
+Web Development,10th,86.5,17,6.8,Yes
+Python,Degree,74.5,16,6.1,Yes
+Java,12th,97.0,9,5.5,Yes
+Python,12th,54.2,18,4.0,Yes
+DSA,12th,56.6,8,6.4,Yes
+Machine Learning,12th,60.7,7,5.2,No
+Python,10th,41.5,12,6.3,Yes
+Machine Learning,10th,67.0,19,6.9,Yes
+Web Development,Diploma,71.2,1,7.6,Yes
+Web Development,12th,60.4,20,7.5,Yes
+DSA,Degree,89.8,22,5.5,Yes
+Machine Learning,Degree,40.6,17,5.5,Yes
+Web Development,Degree,75.1,19,5.2,Yes
+Python,Diploma,36.3,17,8.4,Yes
+Java,12th,91.1,4,4.9,Yes
+Java,Diploma,84.2,25,8.8,Yes
+Machine Learning,10th,60.7,23,4.1,Yes
+Java,Degree,75.3,15,7.8,Yes
+Python,Degree,46.0,7,5.5,Yes
+Java,12th,55.5,22,7.0,Yes
+Java,12th,76.4,18,7.8,Yes
+Web Development,10th,91.5,14,8.4,Yes
+Java,Degree,56.5,18,8.0,Yes
+DSA,Diploma,69.3,5,6.2,Yes
+Machine Learning,Degree,71.1,12,6.0,Yes
+Java,10th,70.4,14,4.5,Yes
+Java,12th,85.9,11,6.9,Yes
+Python,Diploma,88.1,25,5.3,Yes
+Java,Diploma,88.5,9,7.1,Yes
+Python,12th,65.1,8,4.0,Yes
+Machine Learning,Degree,72.8,13,4.3,Yes
+DSA,12th,39.7,22,5.0,Yes
+Python,10th,94.6,13,6.6,Yes
+Web Development,10th,53.5,20,4.4,Yes
+Python,Degree,60.7,6,8.3,Yes
+Machine Learning,Degree,75.5,21,4.7,Yes
+Java,Diploma,52.0,16,6.2,Yes
+DSA,12th,38.7,15,8.4,Yes
+DSA,12th,72.6,12,4.1,Yes
+DSA,Degree,93.1,2,8.9,Yes
+Machine Learning,10th,83.5,9,4.1,No
+Machine Learning,Diploma,39.2,7,5.0,No
+Python,12th,95.1,11,5.8,Yes
+Java,Diploma,92.7,13,4.5,Yes
+Python,Degree,35.7,6,7.4,Yes
+Java,10th,58.9,8,7.8,Yes
+Machine Learning,Diploma,43.3,16,6.7,Yes
+DSA,10th,47.0,15,4.4,No
+Web Development,Diploma,51.7,2,7.6,Yes
+Machine Learning,Diploma,38.0,13,5.5,No
+Python,Degree,52.3,2,5.2,No
+Web Development,10th,60.1,18,4.5,Yes
+DSA,Degree,77.0,6,8.6,Yes
+Java,10th,90.3,19,6.7,Yes
+Java,Diploma,67.7,14,4.9,Yes
+DSA,Degree,49.7,14,8.3,Yes
+Machine Learning,12th,90.2,17,4.9,Yes
+Web Development,Degree,36.8,8,6.9,Yes
+Python,Degree,84.5,19,6.7,Yes
+DSA,10th,63.6,23,4.3,Yes
+DSA,12th,91.7,17,7.9,Yes
+Python,Diploma,83.2,13,6.7,Yes
+Java,12th,49.1,12,5.6,No
+DSA,Diploma,35.9,11,6.7,Yes
+Python,Diploma,60.5,5,7.7,Yes
+Java,10th,96.8,5,5.6,No
+DSA,10th,70.1,18,7.9,Yes
+DSA,Diploma,84.4,1,8.8,Yes
+Python,Diploma,85.3,20,7.5,Yes
+Machine Learning,Degree,96.4,20,7.6,Yes
+Web Development,12th,53.8,20,5.7,Yes
+Machine Learning,10th,75.8,10,5.7,Yes
+Machine Learning,Degree,95.6,25,8.6,Yes
+DSA,10th,57.5,6,5.2,No
+DSA,Degree,65.1,18,7.8,Yes
+Python,Degree,52.3,25,4.4,Yes
+DSA,Degree,73.5,16,5.9,Yes
+Machine Learning,Degree,66.9,23,8.2,Yes
+Java,Diploma,67.5,7,6.5,Yes
+Machine Learning,Diploma,77.9,1,6.0,No
+Java,Diploma,38.3,9,8.4,Yes
+Web Development,Degree,59.0,20,5.7,Yes
+Python,10th,77.4,6,5.4,Yes
+Web Development,Diploma,51.9,6,8.7,Yes
+Machine Learning,Degree,47.4,12,8.1,Yes
+Java,12th,74.9,5,7.4,Yes
+Web Development,Degree,87.3,8,8.3,Yes
+Machine Learning,10th,56.4,6,5.3,No
+Web Development,12th,68.6,11,7.6,Yes
+Java,Diploma,59.5,19,4.9,Yes
+Java,12th,56.6,20,7.9,Yes
+Java,10th,70.3,13,5.8,No
+DSA,Diploma,95.2,18,5.6,Yes
+DSA,Diploma,87.0,8,4.0,Yes
+Machine Learning,10th,90.3,17,8.1,Yes
+Python,Degree,72.7,6,4.2,Yes
+Web Development,12th,52.0,2,4.4,No
+DSA,Diploma,40.6,10,6.3,Yes
+Web Development,12th,41.8,24,4.9,Yes
+Java,Degree,65.0,17,4.5,Yes
+DSA,Diploma,37.9,20,5.3,Yes
+Python,Diploma,94.9,3,4.2,Yes
+DSA,Degree,73.8,4,7.5,Yes
+Machine Learning,10th,73.1,5,7.8,No
+Web Development,12th,49.8,17,6.6,Yes
+Web Development,Degree,45.3,5,8.7,Yes
+DSA,Degree,38.7,11,8.3,Yes
+DSA,Degree,69.0,9,5.5,Yes
+DSA,Diploma,67.1,24,8.5,Yes
+Web Development,Degree,95.8,11,7.9,Yes
+Web Development,12th,66.6,10,8.8,Yes
+Python,Degree,97.1,1,4.7,Yes
+Python,10th,44.8,10,5.9,Yes
+Java,10th,95.4,5,7.2,Yes
+Python,Diploma,89.7,3,5.0,Yes
+DSA,10th,67.9,21,7.2,Yes
+Java,10th,52.9,10,8.3,Yes
+DSA,Degree,71.9,23,6.5,Yes
+Java,Degree,63.3,21,7.9,Yes
+Web Development,Degree,44.4,1,4.6,Yes
+Java,Diploma,53.1,3,6.6,Yes
+Java,10th,81.4,7,8.2,Yes
+Machine Learning,12th,90.4,21,4.0,No
+Python,10th,58.8,1,8.4,Yes
+DSA,Diploma,65.8,7,7.6,Yes
+Python,12th,83.3,13,6.6,Yes
+DSA,12th,84.6,12,6.4,Yes
+Web Development,Diploma,65.5,13,4.8,Yes
+Python,Diploma,44.0,3,6.6,Yes
+DSA,Degree,91.7,18,5.2,Yes
+Python,12th,80.3,4,7.2,Yes
+DSA,12th,47.5,23,7.6,Yes
+Machine Learning,12th,95.3,1,5.6,No
+Machine Learning,12th,81.7,6,8.8,Yes
+Web Development,10th,75.3,8,6.8,Yes
+Java,Diploma,76.2,23,8.8,Yes
+Machine Learning,12th,55.2,10,5.3,No
+DSA,Degree,48.8,13,5.4,Yes
+Machine Learning,Diploma,51.4,9,6.9,No
+DSA,10th,46.4,15,7.0,Yes
+Machine Learning,Degree,35.2,19,4.9,No
+Python,Diploma,50.5,20,6.3,Yes
+DSA,10th,48.5,23,8.5,No
+Machine Learning,12th,43.2,1,8.1,No
+Python,12th,85.0,13,7.6,Yes
+Python,12th,45.9,2,5.3,Yes
+Machine Learning,Degree,67.7,17,8.3,Yes
+Java,Diploma,77.0,12,4.9,Yes
+DSA,10th,85.3,25,8.0,Yes
+Python,12th,36.1,10,5.2,No
+Python,Diploma,41.9,3,5.7,Yes
+Java,10th,36.4,5,7.2,No
+Machine Learning,Diploma,76.8,3,5.5,No
+Machine Learning,12th,38.6,7,8.6,No
+DSA,10th,48.3,19,6.5,Yes
+Python,12th,60.1,21,4.8,Yes
+Java,12th,42.4,22,8.6,Yes
+DSA,Degree,82.4,5,4.3,Yes
+Python,10th,42.1,13,4.5,Yes
+Python,10th,73.9,2,6.2,Yes
+Machine Learning,Degree,93.7,7,8.6,Yes
+Java,10th,53.5,7,6.2,Yes
+Machine Learning,10th,76.6,15,7.3,Yes
+Web Development,10th,44.4,10,4.9,Yes
+Python,Degree,74.4,5,8.6,Yes
+Machine Learning,Diploma,96.9,5,7.0,No
+Python,12th,79.1,12,9.0,Yes
+DSA,10th,86.1,24,7.3,Yes
+Java,Diploma,43.1,23,6.9,Yes
+Python,12th,96.0,4,4.7,Yes
+Web Development,Diploma,69.0,13,5.5,Yes
+Java,10th,51.3,3,8.4,Yes
+Python,12th,97.4,2,6.1,Yes
+Java,Degree,49.5,16,5.4,No
+Machine Learning,10th,62.9,24,8.8,Yes
+Machine Learning,10th,61.0,5,4.6,No
+Python,Diploma,55.1,6,8.1,Yes
+Python,12th,79.2,10,4.2,Yes
+Python,Diploma,92.2,13,8.8,Yes
+DSA,Diploma,61.7,10,7.1,Yes
+Machine Learning,Diploma,58.4,14,8.2,Yes
+Web Development,Degree,88.0,5,8.2,Yes
+DSA,10th,42.0,18,4.3,No
+Machine Learning,10th,37.4,1,8.0,No
+DSA,12th,41.3,13,5.4,Yes
+DSA,12th,61.7,2,6.7,Yes
+Web Development,Degree,41.8,19,4.2,Yes
+Web Development,10th,64.2,7,6.5,Yes
+Python,12th,38.4,23,5.1,No
+Python,Diploma,57.8,17,8.8,Yes
+Java,Degree,46.0,23,5.0,No
+DSA,12th,57.0,17,7.4,Yes
+DSA,Diploma,66.3,7,4.6,No
+Java,12th,73.2,6,8.1,Yes
+DSA,Diploma,87.8,13,6.2,Yes
+Web Development,10th,68.1,5,7.5,Yes
+Python,10th,96.7,13,6.1,Yes
+Web Development,10th,82.6,4,4.3,Yes
+DSA,10th,92.6,2,4.1,No
+Machine Learning,12th,69.3,18,4.3,Yes
+Web Development,10th,54.8,22,9.0,Yes
+Java,10th,51.1,20,6.5,Yes
+Web Development,Degree,93.5,13,7.9,Yes
+DSA,12th,75.8,7,6.3,Yes
+Python,Degree,59.1,18,7.7,Yes
+DSA,10th,44.4,16,5.4,No
+DSA,Diploma,50.6,6,7.8,No
+Java,Diploma,71.7,4,9.0,Yes
+Python,10th,79.8,9,4.8,Yes
+Java,10th,48.5,2,6.6,No
+Machine Learning,12th,41.7,14,4.3,No
+Python,Diploma,41.0,18,8.7,Yes
+Java,Diploma,78.1,25,7.1,Yes
+Machine Learning,Degree,91.8,4,4.4,No
+Python,Diploma,93.5,17,4.2,Yes
+Python,Degree,91.3,10,6.7,Yes
+Python,Degree,94.6,12,6.6,Yes
+Java,Degree,96.3,12,6.2,Yes
+Java,10th,86.1,9,6.7,Yes
+Web Development,Degree,77.0,6,8.2,Yes
+Python,Diploma,72.5,3,7.8,Yes
+Java,Degree,77.5,19,5.4,Yes
+DSA,12th,64.2,25,6.0,Yes
+DSA,10th,51.8,19,5.8,No
+Web Development,10th,84.8,14,4.6,Yes
+DSA,12th,46.2,10,7.4,Yes
+Machine Learning,12th,56.0,13,5.8,No
+DSA,Degree,46.4,21,4.2,Yes
+DSA,Diploma,87.6,13,5.9,Yes
+Web Development,Degree,36.6,15,6.6,Yes
+DSA,10th,44.6,11,4.5,No
+Web Development,12th,87.0,14,5.4,Yes
+Python,12th,51.8,13,6.7,Yes
+Machine Learning,10th,90.5,5,8.9,No
+Java,Degree,72.9,3,6.1,Yes
+Python,10th,53.9,7,9.0,Yes
+Java,Diploma,76.7,20,7.2,Yes
+Java,Degree,41.8,7,6.4,Yes
+Python,Diploma,46.8,8,4.2,Yes
+Machine Learning,10th,60.2,25,8.2,Yes
+Java,Diploma,92.1,9,7.8,Yes
+Web Development,10th,73.8,14,5.6,Yes
+Java,Diploma,52.2,19,6.1,Yes
+DSA,Degree,91.5,24,4.3,Yes
+Web Development,10th,69.4,24,4.0,Yes

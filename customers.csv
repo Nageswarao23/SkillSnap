@@ -1,0 +1,6 @@
+customer_id,age,tenure_months,monthly_charges,churned
+1001,34,12,65.50,Yes
+1002,45,48,89.00,No
+1003,29,6,55.20,Yes
+1004,52,60,95.00,No
+1005,23,3,45.00,Yes
